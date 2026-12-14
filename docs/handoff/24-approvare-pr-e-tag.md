@@ -12,7 +12,7 @@ Approvare la fusione di una ondata in `main`. Creare un tag di versione, che fa 
 - Ogni ondata: alla fine dell'ondata.
 - Pre-release `v0.2.0-prova.1`: prima della prova 1, quindi prima del 18 gennaio 2027.
 - Pre-release `v0.2.0-prova.2`, `-prova.3` e così via: correzioni della 1b.3, prima di `v0.2.0`, senza spostare `latest`.
-- Release `v0.2.0`: fine della fase 1, entro il 21 febbraio 2027.
+- Release `v0.2.0`: fine della fase 1, entro il 7 febbraio 2027.
 
 ## Tempo stimato
 

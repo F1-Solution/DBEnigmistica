@@ -9,7 +9,7 @@ Installare un modello aperto sul PC, se la scheda grafica lo consente. Verificar
 
 ## Scadenza
 
-**25 gennaio 2027**, inizio della ondata 1.4. Il confronto dei Fornitori AI parte solo con queste verifiche fatte.
+**18 gennaio 2027**, inizio della ondata 1.4. Il confronto dei Fornitori AI parte solo con queste verifiche fatte.
 
 ## Tempo stimato
 
@@ -21,7 +21,7 @@ Installare un modello aperto sul PC, se la scheda grafica lo consente. Verificar
 - File 01 completato per l'abbonamento.
 - L'agente principale ha scelto i piani gratuiti candidati e il modello locale.
 
-NOTA: La scelta del modello e dei piani non è ancora fatta. Questo file va completato con l'agente prima del 25 gennaio 2027.
+NOTA: La scelta del modello e dei piani non è ancora fatta. Questo file va completato con l'agente prima del 18 gennaio 2027.
 
 ## Cosa ti serve
 

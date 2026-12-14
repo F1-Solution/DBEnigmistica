@@ -9,7 +9,7 @@ Correggere i risultati attesi di 15-20 pagine del Set di riferimento. Ogni pagin
 
 ## Scadenza
 
-**25 gennaio 2027**. La ondata 1.4 non parte senza i risultati attesi corretti (PLAN di fase 1).
+**18 gennaio 2027** (inizio della ondata 1.4). La ondata 1.4 non parte senza i risultati attesi corretti (PLAN di fase 1).
 
 ## Tempo stimato
 

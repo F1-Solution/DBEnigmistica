@@ -10,7 +10,7 @@ Verificare se l'abbonamento Claude consente l'uso non interattivo di Claude Code
 ## Scadenza
 
 - **6 dicembre 2026** per l'abbonamento. La ROADMAP citava il 7 dicembre; la data è fissata al 6 dicembre dal 20/11/2026 (`docs/fase-1b-decisioni.md`).
-- Per i piani gratuiti: prima dell'ondata 1.4, cioè dal 25 gennaio 2027. Vedi il file 09.
+- Per i piani gratuiti: prima dell'ondata 1.4, cioè dal 18 gennaio 2027. Vedi il file 09.
 
 ## Tempo stimato
 

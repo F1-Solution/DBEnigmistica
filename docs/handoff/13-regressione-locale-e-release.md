@@ -9,10 +9,10 @@ Eseguire la regressione sul Set di riferimento, sul PC del proprietario, prima d
 
 ## Scadenza
 
-- Prima prova: entro il 27/11/2026, sul Set sintetico.
-- Rilancio: entro il 6/12/2026, dopo il ricalcolo del 2/12.
+- Prima prova: entro il 27/11/2026 (scaduta), sul Set sintetico.
+- Rilancio: entro il 6/12/2026 (scaduta), dopo il ricalcolo del 2/12.
 - Prima di ogni release.
-- Per la release `v0.2.0`: entro il 21 febbraio 2027.
+- Per la release `v0.2.0`: entro il 7 febbraio 2027.
 
 ## Tempo stimato
 
