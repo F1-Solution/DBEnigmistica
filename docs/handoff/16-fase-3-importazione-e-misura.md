@@ -11,7 +11,7 @@ Importare almeno due Riviste reali nello Studio. Verificare i Giochi da tastiera
 
 ## Scadenza
 
-Entro la chiusura della fase 3, stimata al **14 marzo 2027**.
+Entro la chiusura della fase 3, stimata al **14 febbraio 2027**.
 
 ## Tempo stimato
 

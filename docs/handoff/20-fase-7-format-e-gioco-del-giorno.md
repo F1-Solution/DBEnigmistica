@@ -11,7 +11,7 @@ Proporre due o tre idee di format originali. Eseguire la prova sulle crittografi
 
 ## Scadenza
 
-Chiusura della fase 7, stimata al **27 giugno 2027**. La domanda 9 della ROADMAP va risolta entro la fase 7.
+Chiusura della fase 7, stimata al **23 maggio 2027**. La domanda 9 della ROADMAP va risolta entro la fase 7.
 
 ## Tempo stimato
 

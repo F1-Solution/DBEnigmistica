@@ -11,7 +11,7 @@ Fornire pagine di rebus, di sudoku e di giochi logici con i risultati attesi. In
 
 ## Scadenza
 
-Chiusura della fase 5, stimata al **2 maggio 2027**.
+Chiusura della fase 5, stimata al **28 marzo 2027**.
 
 ## Tempo stimato
 
