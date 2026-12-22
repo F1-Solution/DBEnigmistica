@@ -4,7 +4,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageVersion Include="bblanchon.PDFium.Linux" Version="160.0.8165" />
+    <PackageVersion Include="bblanchon.PDFium.Linux" Version="162.0.8230" />
     <PackageVersion Include="bblanchon.PDFium.Win32" Version="160.0.8165" />
     <PackageVersion Include="coverlet.collector" Version="10.1.1" />
     <PackageVersion Include="Corvus.Text.Json.Validator" Version="5.8.12" />
