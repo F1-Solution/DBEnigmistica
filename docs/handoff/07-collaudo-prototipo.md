@@ -9,7 +9,7 @@ Verificare che il prototipo si apra, generi e faccia rivedere i Giochi con il cr
 
 ## Scadenza
 
-- **Data:** 7 dicembre 2026.
+- **Data:** 14 marzo 2027.
 - Il collaudo chiude la 1b.2 insieme all'approvazione della PR. La pre-release `v0.2.0-prova.1` esce dalla CI dopo l'unione.
 
 ## Tempo stimato
