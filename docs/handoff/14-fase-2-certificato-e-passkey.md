@@ -11,7 +11,7 @@ Installare il certificato locale dello Studio sui dispositivi di casa. Registrar
 
 ## Scadenza
 
-Entro la chiusura della fase 2, stimata al **17 gennaio 2027**. Il collaudo cade prima della prova 1, quindi va tenuto breve (ROADMAP, fase 2).
+Entro la chiusura della fase 2, stimata al **13 giugno 2027**. Il collaudo cade dopo G1, quindi va tenuto breve (ROADMAP, fase 2).
 
 ## Tempo stimato
 

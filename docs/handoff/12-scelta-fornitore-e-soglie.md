@@ -9,7 +9,7 @@ Scegliere il Fornitore AI predefinito per l'estrazione, sul rapporto di confront
 
 ## Scadenza
 
-**7 febbraio 2027**, fine della fase 1.
+**13 giugno 2027**, chiusura della fase 1.
 
 ## Tempo stimato
 

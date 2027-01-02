@@ -3,7 +3,7 @@
 Documento 05 della serie business. Data: 10 novembre 2026. Autore: Product Manager.
 Input letti per intero: documenti 01 (ricerca di mercato), 02 (strategia e competitor), 03 (posizionamento e prezzi), 04 (duello strategico), `docs/VALUTAZIONE-STATO-ATTUALE.md`, `docs/PROMPT-INIZIALE.md`, `docs/giochi_enigmistici.md`, più le decisioni del proprietario.
 Destinatari: il proprietario (decisione) e il team tecnico (ridisegno delle fasi).
-*Ricalcolo del 01/12/2026 (10 ore a settimana, 50 EUR l'ora; richiesta della sessione PORTFOLIO): ore, prezzi minimi, pareggio, scenari e soglie usano 10 ore a settimana (mercato compreso) e l'ora a 50 € invece di 7 ore e 35 €. Le date ridatate sono in `ROADMAP.md`, sezione 5.*
+*Ricalcolo del 02/01/2027 (agenti per il codice; 2 ore umane a settimana del proprietario, con un picco di 6 ore per 6 settimane dal 10/05/2027; 50 EUR l'ora umana): ore, pareggio, scenari e prove usano questo modello. Le date di calendario di questo documento, dove non diversamente indicato, sono quelle del piano originale e sono superate: le date valide sono in `ROADMAP.md`, sezione 5.*
 
 **Convenzioni**
 - **[D1]...[D4]**: dato preso dai documenti 01-04, che riportano la fonte originale. **[VT]**: dalla valutazione tecnica.
@@ -18,9 +18,9 @@ Destinatari: il proprietario (decisione) e il team tecnico (ridisegno delle fasi
 
 1. **Strategia unica, "Bottega d'autore"**: DBEnigmistica è un autore-produttore di giochi enigmistici originali in italiano, creati con assistenza AI e firmati da una persona. Il sito pubblico è vetrina e laboratorio, non il motore di ricavo.
 2. **Ricavi in ordine di priorità**: fornitura di giochi a chi li pubblica (a pezzo e "gioco del giorno" in licenza con lettore incorporabile), poi raccolte e libri, poi abbonamento solo oltre una soglia. Esclusi: archivio per editori, pubblicità, licenza del motore.
-3. **Il pezzo critico è il Motore di creazione**: entro febbraio 2027 deve portare la revisione di un gioco breve sotto i 20 minuti. Se non ci riesce, la strategia non regge.
+3. **Il pezzo critico è il Motore di creazione**: entro la soglia G1 (31 maggio 2027) deve portare la revisione di un gioco breve sotto i 20 minuti. Se non ci riesce, la strategia non regge.
 4. **MVP** (dicembre 2026-febbraio 2027, sito online a marzo 2027): Motore di creazione e Studio per 3 tipologie, lettore accessibile, sito con gioco del giorno e newsletter, Admin minimo, registro di provenienza e del contributo umano.
-5. **Ore** (base 10 a settimana dal 01/12/2026, ora valorizzata a 50 €): nel primo trimestre 7 di sviluppo, 1,5 di contenuti e 1,5 di mercato e legale; dal secondo anno 2 / 5,5 / 2,5.
+5. **Ore** (2 umane a settimana, picco di 6 per 6 settimane dal 10/05/2027; il codice lo scrivono gli agenti): circa 160 ore fino al lancio, cioè 21 di revisione, 38,5 di prove, 78,5 di campo e 22 di marketing.
 6. **Soglie**: M3 tempo di revisione; M6 300 iscritti e 25% di ritorno settimanale; M9 prima vendita a un compratore; ricavi netti mensili di almeno 200 € a M12, 450 € a M18 e 800 € a M24. Sotto 400 € a M24 ci si ferma.
 7. **Budget dei primi 12 mesi**: circa 2.300 € (intervallo 1.100-4.200). La voce che non si taglia è il parere legale.
 8. **Prezzi di fornitura stimati** (nessun dato italiano trovato): 25 € un gioco breve, 75 € un cruciverba medio, 150 € uno grande, 49-99 € al mese il gioco del giorno in licenza. I riferimenti USA vanno da 50 a 750 dollari a gioco [F1-F4].
@@ -35,7 +35,7 @@ Destinatari: il proprietario (decisione) e il team tecnico (ridisegno delle fasi
 - **Concorrenza** [D2]: il Corriere regala 7 giochi quotidiani e vende l'abbonamento solo giochi a 5 € il primo anno, poi a 24,99 € l'anno. Keesing e Amuse Labs vendono piattaforme di giochi agli editori, ma non coprono le tipologie italiane.
 - **Vincolo legale** [D2]: i giochi delle riviste non si ripubblicano. Per la legge 132/2025 un'opera fatta con l'AI è tutelata solo se è frutto del lavoro intellettuale di una persona.
 - **Stato tecnico** [VT]: nulla funziona in produzione. Il progetto .NET compila, ma la pipeline PDF restituisce pagine bianche e non esiste un lettore web. Si possono riusare il modello di dominio, il database e il catalogo delle tipologie.
-- **Proprietario** [P]: lavora da solo, 10 ore a settimana (decisione del 29/11/2026; prima 5-10), senza contatti con editori né autori partner. Vuole un reddito integrativo entro 24 mesi, con soglie di arresto. Mette al centro la creazione di giochi originali e di nuovi format con assistenza AI.
+- **Proprietario** [P]: lavora da solo, 2 ore umane a settimana con un picco di 6 a maggio-giugno 2027, e il codice lo scrivono gli agenti (decisione del 02/01/2027), senza contatti con editori né autori partner. Vuole un reddito integrativo entro 24 mesi, con soglie di arresto. Mette al centro la creazione di giochi originali e di nuovi format con assistenza AI.
 
 ---
 
@@ -69,7 +69,7 @@ Nel documento 04 questa è la "Strategia A modificata" (sezioni 3 e 8.3). A perd
 
 - **Archivio giocabile per editori** (B, consigliata dai documenti 02 e 03): richiede contatti diretti con almeno due editori, che il proprietario non ha. Senza contatti il documento 04 stima il 20-30% di probabilità di un pilota pagato entro il mese 9. In più, correggere archivi altrui consuma le stesse ore che la strada B prometteva di risparmiare. Resta un **listino dormiente**: si riattiva solo se un editore lo chiede di sua iniziativa.
 - **Ibrida con decisione al mese 4** (C, vincitrice del documento 04): il suo ramo editori era la digitalizzazione di archivi, ora esclusa. Tengo il suo metodo: lettore prima, motore di estrazione per ultimo, marchio neutro, soglie fisse. Cambia il ramo commerciale: non più digitalizzazione per editori, ma vendita di giochi originali a chi li pubblica.
-- **Sito per giocatori con abbonamento come motore di ricavo** (A pura, tesi del documento 01): il pareggio richiede circa 800 abbonati, cioè circa 40.000 utenti attivi al mese (580 e 29.000 nel documento 03, con l'ora a 35 € [D3]). Non è raggiungibile in 24 mesi con 10 ore a settimana e senza budget di acquisizione.
+- **Sito per giocatori con abbonamento come motore di ricavo** (A pura, tesi del documento 01): il pareggio richiede circa 200 abbonati, cioè circa 10.000 utenti attivi al mese [S] (con 2 ore a settimana e l'ora a 50 €; 800 e 40.000 con l'ora a 35 € nel documento 03 [D3]). Non è raggiungibile in 24 mesi con 2 ore a settimana e senza budget di acquisizione.
 
 ### 3.3 Cosa tengo e cosa cambio di ciascun documento
 
@@ -77,14 +77,14 @@ Nel documento 04 questa è la "Strategia A modificata" (sezioni 3 e 8.3). A perd
 |---|---|---|---|
 | **01 Ricerca di mercato** | Nicchia di giocatori; posizionamento "varietà italiana giocabile"; abbonamento più licenze B2B; scenario base 25-35 mila € l'anno a 24 mesi con 50.000 utenti attivi al mese | Il vuoto sulle tipologie italiane, l'accessibilità per gli over 65, il gioco del giorno come aggancio, gli aiuti e la verifica, il rischio diritti | L'abbonamento scende al 4° posto tra le linee di ricavo. Lo scenario base del documento 01 non è un obiettivo: il mio scenario base a M24 vale circa 11 mila € l'anno. La "licenza B2B dei contenuti originali", che lì era una nota, diventa la linea principale |
 | **02 Strategia e competitor** | B2B "archivio giocabile" per editori; vetrina non monetizzata; criterio di arresto: 3 editori interessati su 10 al mese 3 e 15.000 € contrattualizzati al mese 12 | Analisi legale, campo provenienza e licenza, Studio monoutente, "mai ripubblicare giochi estratti", niente licenza del motore, Keesing e Amuse Labs come riferimenti | Il servizio per editori diventa dormiente. Il motore di estrazione torna a essere uno strumento privato, all'ultimo posto. La vetrina diventa laboratorio e catalogo. Le soglie sono più basse (sezione 8), perché si parte senza contatti |
-| **03 Prezzi** | Linea giocatori a 3,49 € al mese e 29,99 € l'anno, fondatori a 19,99 €; linea editori con avvio, canone e prezzo per pagina; 460 ore l'anno; 11 giochi a settimana | Prezzi consumer e costi unitari (AI, Stripe, hosting); prezzo fondatori; principio "annuale come opzione predefinita"; costo per gioco (12 minuti per un gioco breve, 45 per un cruciverba) come obiettivo | Aggiungo il **listino fornitore**, che mancava (sezione 5.2). Sospendo il listino editori. Le ore sono circa 460 l'anno, come nel documento 03, ma comprendono il mercato; l'ora vale 50 € invece di 35. La soglia di attivazione dell'abbonamento passa a 1.000 iscritti alla newsletter e 300 giochi in archivio. Il questionario sul prezzo scende da 150 a 60 risposte, perché il pubblico iniziale è piccolo |
+| **03 Prezzi** | Linea giocatori a 3,49 € al mese e 29,99 € l'anno, fondatori a 19,99 €; linea editori con avvio, canone e prezzo per pagina; 460 ore l'anno; 11 giochi a settimana | Prezzi consumer e costi unitari (AI, Stripe, hosting); prezzo fondatori; principio "annuale come opzione predefinita"; costo per gioco (12 minuti per un gioco breve, 45 per un cruciverba) come obiettivo | Aggiungo il **listino fornitore**, che mancava (sezione 5.2). Sospendo il listino editori. Le ore umane sono circa 100 l'anno, con 2 a settimana e il mercato compreso, invece di circa 460 del documento 03; l'ora vale 50 € invece di 35. La soglia di attivazione dell'abbonamento passa a 1.000 iscritti alla newsletter e 300 giochi in archivio. Il questionario sul prezzo scende da 150 a 60 risposte, perché il pubblico iniziale è piccolo |
 | **04 Duello** | Vince C con soglie al mese 4 (500 iscritti, 30% di ritorno, 1 pilota); 10 contatti con editori nei mesi 1-4 | Lettore per primo, estrazione per ultima, formato quotidiano a basso costo, marchio neutro, "ogni prova costa meno di un mese e può chiudere una strada" | Soglie spostate: il sito va online a marzo 2027, quindi la soglia sul pubblico è a fine maggio (M6), più bassa (300 iscritti, 25%) ma con tre mesi di sito online invece di uno. I contatti partono solo dopo che il motore ha superato la soglia di M3, come chiede il proprietario |
 
 ### 3.4 Numeri contraddittori tra i documenti e scelta
 
 | Tema | Valori in conflitto | Scelta |
 |---|---|---|
-| Ore disponibili | 460 l'anno, cioè 10 a settimana [D3]; 250 in sei mesi [D4] | **10 ore a settimana** dal 01/12/2026 (prima 7), circa 460 l'anno su 46 settimane, mercato compreso. Sezione 11 con i casi a 5 e 7 ore |
+| Ore disponibili | 460 l'anno, cioè 10 a settimana [D3]; 250 in sei mesi [D4] | **2 ore umane a settimana** (picco di 6 per 6 settimane nel 2027), circa 160 fino al lancio, mercato compreso; il codice lo scrivono gli agenti. Sezione 11 con le varianti |
 | Valore dell'ora | 35 € [D3] | **50 €** dal 01/12/2026 [P]: vale per i prezzi minimi, il pareggio e la lettura delle soglie |
 | Tempo di revisione per gioco | 12 minuti breve, 45 cruciverba [D3]; 20-45 minuti [D4] | Obiettivo 15-20 minuti per un gioco breve e 45 per un cruciverba medio; la prova 1 sostituisce le stime con misure |
 | Giochi nuovi a settimana | 7-15 [D1]; 11 [D3]; 5-10 [D4] | **7 brevi** (uno al giorno) più **1 cruciverba medio ogni 2 settimane** sul sito, più la produzione inedita per la vendita |
@@ -117,7 +117,7 @@ Nel documento 04 questa è la "Strategia A modificata" (sezioni 3 e 8.3). A perd
 | **L1** | **Fornitura di giochi originali**: a pezzo, a pacchetto o su commissione; cessione esclusiva o licenza non esclusiva | È la linea che il proprietario ha aperto. Ogni gioco si paga una volta per tutte, non serve un pubblico proprio e non serve un abbonato alla volta | Campionario a M6, prima vendita entro M9 | Sezione 5.2 |
 | **L2** | **Gioco del giorno in licenza** con lettore incorporabile nel sito o nella newsletter del cliente | Ricavo ricorrente, la stessa produzione serve più clienti (licenza non esclusiva) e il lettore diventa un vantaggio | M10 (settembre 2027) | Micro 49 € al mese (fino a 5.000 partite al mese); Piccolo 99 € al mese (fino a 20.000); annuale anticipato -15%; 30 giorni di prova gratuita |
 | **L3** | **Raccolte e libri**: PDF stampabili e libri stampati su Amazon KDP | Non richiede contatti e sfrutta giochi già pubblicati. È anche la prima prova che qualcuno paga per questi giochi | Primo PDF ad aprile-maggio 2027; primo libro a ottobre 2027 | PDF da 50 giochi a 4,99 € [D3]; libro da 100 giochi a caratteri grandi a 9,99 € |
-| L4 | **Abbonamento "Solutore"** sul sito | Rende solo con molti iscritti; il pareggio a costo pieno vuole circa 800 abbonati con l'ora a 50 € (580 a 35 € [D3]) | Non prima di M13 e solo con almeno 1.000 iscritti alla newsletter e 300 giochi in archivio | Prezzi del documento 03: 3,49 € al mese, 29,99 € l'anno, fondatori 19,99 € il primo anno |
+| L4 | **Abbonamento "Solutore"** sul sito | Rende solo con molti iscritti; il pareggio a costo pieno vuole circa 200 abbonati con l'ora a 50 € e 2 ore a settimana (800 a 35 € [D3]) | Non prima di M13 e solo con almeno 1.000 iscritti alla newsletter e 300 giochi in archivio | Prezzi del documento 03: 3,49 € al mese, 29,99 € l'anno, fondatori 19,99 € il primo anno |
 | L5 | **Licenza per strutture** (RSA, centri anziani, scuole): stampa illimitata per uso interno | Pubblico coerente con l'accessibilità, ma va raggiunto struttura per struttura | Dopo M18, se L3 dimostra domanda dagli animatori | 79 € l'anno [D3] |
 | - | Pubblicità | Esclusa: con il traffico atteso vale 75-225 € al mese e peggiora l'esperienza degli anziani [D3] | Da rivalutare oltre 300.000 pagine viste al mese | - |
 | - | Licenza del motore; archivio per editori | Esclusa / dormiente (sezione 3.2) | - | - |
@@ -175,7 +175,7 @@ Ricavi netti mensili, cioè dopo IVA e commissioni.
 | **Margine** | circa -50 € | **circa 740 €** | circa 2.200 € |
 | Esito alla soglia di M24 (sezione 8) | fermarsi | continuare, di poco | continuare e investire |
 
-Lo scenario ottimista non comprende la vendita di un format di successo: è un'opzione, non un piano. Con 10 ore a settimana, cioè circa 43 al mese, il margine del caso base vale circa 17 € l'ora, un terzo dei 50 € a cui si valorizza l'ora (con 7 ore erano circa 23 €). L1 sale da 250 a 310 € perché i prezzi della sezione 5.2 salgono del 25%, a volumi invariati; le altre linee hanno prezzi di mercato e non cambiano.
+Lo scenario ottimista non comprende la vendita di un format di successo: è un'opzione, non un piano. Con 2 ore a settimana, cioè circa 8,7 al mese, il margine del caso base vale circa 85 € per ora umana, sopra i 50 € a cui si valorizza; il dato vale solo se i volumi di L1 e L3 stanno nelle ore disponibili, e a 2 ore non è garantito. Lo scenario base (890 €) presuppone 21 mesi di Sito: si raggiunge verso l'aprile 2030. A M24 (novembre 2028) il Sito avrà circa 4,5 mesi di vita. L1 sale da 250 a 310 € perché i prezzi della sezione 5.2 salgono del 25%, a volumi invariati; le altre linee hanno prezzi di mercato e non cambiano.
 
 ---
 
@@ -188,7 +188,7 @@ Lo scenario ottimista non comprende la vendita di un format di successo: è un'o
 | **Lettore** | Componente che rende giocabile ogni tipologia: verifica, aiuti progressivi, caratteri grandi, stampa. Lo stesso componente gira sul sito pubblico e, incorporato, nei siti dei clienti | Serve a tutte le linee di ricavo. Un lettore incorporabile trasforma un gioco venduto in un servizio ricorrente (L2) | **MVP** sul sito; **seconda ondata** la versione incorporabile, ma l'architettura deve prevederla da subito |
 | **Sito pubblico** | Sito aperto a tutti con gioco del giorno, archivio recente, guide alle tipologie, iscrizione alla newsletter, condivisione del risultato | Laboratorio (quali formati trattengono), portafoglio per i compratori, canale per raccolte e abbonamento | **MVP** |
 | **Admin** | Area del sito per programmare e pubblicare i giochi, cambiare l'aspetto e vedere la dashboard d'uso | Senza programmazione anticipata il gioco del giorno consuma ore ogni giorno; senza dashboard non si possono verificare le soglie | **MVP**: calendario, pubblicazione, dashboard essenziale. **Seconda ondata**: aspetto del sito, dashboard per cliente. **Dopo**: rapporti avanzati |
-| **Motore di estrazione** | Acquisizione delle pagine delle riviste del proprietario per farne una libreria privata di riferimento (formati, difficoltà, stile) | Nessun ricavo diretto, perché i giochi estratti non si pubblicano [P]. Può dare al Motore di creazione statistiche aggregate (lunghezze, tipologie, difficoltà), ma solo dopo il parere legale [D2] | **Dopo** (T6, marzo-maggio 2028), solo se il parere legale lo consente. Se il proprietario lo vuole prima per piacere personale, è tempo fuori dalle 10 ore commerciali |
+| **Motore di estrazione** | Acquisizione delle pagine delle riviste del proprietario per farne una libreria privata di riferimento (formati, difficoltà, stile) | Nessun ricavo diretto, perché i giochi estratti non si pubblicano [P]. Può dare al Motore di creazione statistiche aggregate (lunghezze, tipologie, difficoltà), ma solo dopo il parere legale [D2] | **Dopo** (T6, marzo-maggio 2028), solo se il parere legale lo consente. Se il proprietario lo vuole prima per piacere personale, è tempo fuori dalle 2 ore settimanali |
 
 ---
 
@@ -261,20 +261,22 @@ Lo scenario ottimista non comprende la vendita di un format di successo: è un'o
 - Il documento 02 chiedeva 15.000 € contrattualizzati al mese 12. Il documento 04 chiedeva 500 iscritti e un pilota al mese 4.
 - Le mie soglie sono più basse perché il proprietario parte senza contatti, con poche ore e senza servizio agli editori.
 - Sono più severe in un punto: fermano tutto già a M3 se il motore non funziona, perché senza motore la strategia non ha basi.
-- Con 10 ore a settimana e l'ora a 50 € (ricalcolo del 01/12/2026) le soglie in euro non cambiano, perché sono l'obiettivo del proprietario (domanda aperta 1). Cambia la parte di tempo che pagano: circa 43 ore al mese valgono circa 2.170 €, e gli 800 € di G6 ne coprono circa il 37% (circa il 75% con 7 ore e 35 €). Il pareggio a costo pieno è di circa 2.300 € al mese con i costi vivi, vicino allo scenario ottimista. Le date delle soglie da G2 in poi sono in `ROADMAP.md`, sezione 5.3.
+- Con 2 ore umane a settimana e l'ora a 50 € (ricalcolo del 02/01/2027) le soglie in euro non cambiano, perché sono l'obiettivo del proprietario (domanda aperta 1). Cambia la parte di tempo che pagano: circa 8,7 ore al mese valgono circa 430 €, meno degli 800 € di G6. Il pareggio a costo pieno è di circa 580 € al mese con i costi vivi. G6 è al 30 aprile 2030 con 800 €, e il controllo della soglia resta a G1. Le date valide delle soglie (G1 il 31 maggio 2027, G2 e G3 il 31 ottobre 2028, G4 il 30 aprile 2029, G5 il 31 ottobre 2029) sono in `ROADMAP.md`, sezione 5.3; le date della tabella sono quelle del piano originale, superate.
 
 ---
 
 ## 9. Prove decisive dei primi sei mesi
 
+Periodi ripianificati il 02/01/2027 (`ROADMAP.md`, sezione 5.4). Le diciture M3 e M6 nella tabella si riferiscono al piano originale.
+
 | # | Prova | Periodo | Ore | Euro | Misura | Soglia |
 |---|---|---|---|---|---|---|
-| 0 | **Parere legale** (prerequisito) | gen - feb 2027 | 3 | 500-1.000 € | Risposte scritte alle domande della sezione 12, rischio 2 | Nessun sito online prima del parere |
-| 1 | **Costo di creazione**: il proprietario genera e rivede 5 candidati per ciascuna delle 6 famiglie, cronometrando | feb 2027 | 14 | 0 € di API (abbonamento Claude) | Minuti mediani di revisione, quota accettata, errori trovati da un secondo controllo | G1 |
-| 2 | **Gradimento del formato**: gruppo di 20-30 persone, almeno metà sopra i 55 anni, gioca alla cieca 2-3 candidati per il gioco del giorno e il format | fine feb 2027 | 6 | 0 € | Completamento, tempo, voto da 1 a 5, "lo rigiocheresti domani?" | Si sceglie il formato con il completamento più alto e un voto di almeno 3,5 |
-| 3 | **Abitudine**: sito online con gioco del giorno, condivisione e newsletter | mar - mag 2027 | 20 (canali e comunità) | 0-150 € di promozione | Iscritti, ritorno settimanale, partite completate | G2 |
-| 4 | **Disponibilità a pagare dei solutori**: raccolta PDF da 50 giochi a 4,99 € e questionario sul prezzo (almeno 60 risposte) | apr - mag 2027 | 8 | 0-30 € | Vendite, conversione dalla newsletter, prezzo "troppo caro" mediano | Almeno 25 vendite; il questionario fissa il prezzo di L4 (regola del documento 03, esperimento 1) |
-| 5 | **Disponibilità a pagare dei compratori**: campionario di 20 giochi, listino, dossier di paternità e demo; prime 10 proposte | mag 2027 (poi fino ad agosto) | 12 entro M6 | 0 € | Risposte, richieste di prezzo, obiezioni | Entro M6: almeno 2 risposte su 10. Poi G3 |
+| 0 | **Parere legale** (prerequisito) | dic 2026 - gen 2027 | 3 | 500-1.000 € | Risposte scritte alle domande della sezione 12, rischio 2 | Nessun sito online prima del parere |
+| 1 | **Costo di creazione**: il proprietario genera e rivede 5 candidati per ciascuna delle 6 famiglie, cronometrando | 15 mar - 16 mag 2027 | 14 | 0 € di API (abbonamento Claude) | Minuti mediani di revisione, quota accettata, errori trovati da un secondo controllo | G1 |
+| 2 | **Gradimento del formato**: gruppo di 20-30 persone, almeno metà sopra i 55 anni, gioca alla cieca 2-3 candidati per il gioco del giorno e il format | giu 2028 | 6 | 0 € | Completamento, tempo, voto da 1 a 5, "lo rigiocheresti domani?" | Si sceglie il formato con il completamento più alto e un voto di almeno 3,5 |
+| 3 | **Abitudine**: sito online con gioco del giorno, condivisione e newsletter | lug - ott 2028 | 20 (canali e comunità) | 0-150 € di promozione | Iscritti, ritorno settimanale, partite completate | G2 |
+| 4 | **Disponibilità a pagare dei solutori**: raccolta PDF da 50 giochi a 4,99 € e questionario sul prezzo (almeno 60 risposte) | ago - ott 2028 | 8 | 0-30 € | Vendite, conversione dalla newsletter, prezzo "troppo caro" mediano | Almeno 25 vendite; il questionario fissa il prezzo di L4 (regola del documento 03, esperimento 1) |
+| 5 | **Disponibilità a pagare dei compratori**: campionario di 20 giochi, listino, dossier di paternità e demo; prime 10 proposte | ago 2028 (poi fino a ottobre 2028) | 12 entro M6 | 0 € | Risposte, richieste di prezzo, obiezioni | Entro M6: almeno 2 risposte su 10. Poi G3 |
 | | **Totale nei primi 6 mesi** | | **circa 63 ore** (dentro le ore di contenuti e mercato) | **500-1.180 €** | | |
 
 *Aggiornato il 20/11/2026 per allinearsi al ROADMAP: la prova 1 misura sei famiglie con 5 candidati ciascuna, senza spesa API (abbonamento Claude). Le ore passano da 15 a 14, come nella fase 1b (`docs/fase-1b-decisioni.md`).*
@@ -299,32 +301,32 @@ Obiettivi [S]: 800 a settimana a M6, 2.500 a M12, 8.000 a M24.
 
 ## 11. Ore settimanali (tensione 2) e budget
 
-### 11.1 Come si dividono 5-10 ore
+### 11.1 Come si dividono le ore umane
 
-Lo sviluppo è delegato in gran parte ad agenti AI. Al proprietario restano specifiche, revisione del codice, prove e rilascio: stimo circa 1 ora sua ogni 3-5 ore di lavoro degli agenti [S].
-La revisione dei giochi invece non si delega, perché è proprio il contributo umano che li rende tutelabili.
+Il codice lo scrivono gli agenti. Al proprietario restano la revisione (0,75 h, tra 0,5 e 1, per ogni blocco di circa 20 ore-equivalenti, chiuso con build e test verdi e un riepilogo), le prove, il lavoro di campo e il marketing.
+La revisione dei giochi non si delega, perché è proprio il contributo umano che li rende tutelabili.
 
-**Piano base: 10 ore a settimana** (ricalcolo del 01/12/2026, decisione del proprietario del 29/11/2026; prima 7). Le ore di mercato escono dalle 10: sotto un'ora a settimana fino al 28/02/2027, con la prova 1 che ha la precedenza; circa 2 a settimana da marzo a novembre 2027, con un picco di circa 15 ore nel mese del lancio (`docs/03-strategia-marketing.md` del portafoglio, sezione 5.1). Le medie per trimestre seguono le date di `ROADMAP.md`, sezione 5.2.
+**Piano base: 2 ore umane a settimana** (decisione del proprietario del 02/01/2027), con un picco di 6 ore per 6 settimane dal 10/05/2027. Fino al lancio sono circa 160 ore (153-167):
 
-| Periodo | Sviluppo (guida degli agenti) | Contenuti (creazione e revisione) | Mercato e contatti | Totale |
-|---|---|---|---|---|
-| T1 (dic-feb) | 7 | 1,5 (prova 1) | 1,5 (mercato sotto 1 ora, il resto legale) | 10 |
-| T2 (mar-mag) | 7 | 1 | 2 | 10 |
-| T3-T4 (giu-nov 2027) | 3,5 | 4,5 | 2 | 10 |
-| Anno 2 | 2 | 5,5 | 2,5 | 10 |
+| Voce | Ore |
+|---|---|
+| Revisione del codice (28 blocchi) | 21 |
+| Prove | 38,5 |
+| Lavoro di campo | 78,5 |
+| Marketing (4 di contenuti, 10 di presenza, 8 nel mese del lancio) | 22 |
+| **Totale** | **160** |
 
-**Verifica di capacità** (anno 2, 5,5 ore di contenuti = 330 minuti):
-- gioco del giorno: 7 × 15 minuti = 105 minuti;
-- restano 225 minuti: circa 4 cruciverba medi a settimana (inediti per la vendita o format), oppure 2 più il lavoro su raccolte e pacchetti.
+Le ore mese per mese e i picchi degli altri progetti sono in `ROADMAP.md`, sezione 5.2.
 
-Se G1 misura 20 minuti invece di 15, il gioco del giorno sale a 140 minuti e restano circa 3 cruciverba a settimana.
+**Verifica di capacità** (dopo il lancio): a 2 ore a settimana (120 minuti) il gioco del giorno, 7 × 15 minuti = 105 minuti, lascia 15 minuti per tutto il resto. **Non regge** insieme a fornitura, marketing e manutenzione, e con G1 a 20 minuti (140 minuti) non regge nemmeno il solo gioco del giorno. Le ore dopo il lancio vanno ridecise prima del lancio.
 
 **Varianti**
 
-| Ore a settimana | T1 | T2 | T3-T4 | Anno 2 | Cosa si perde |
-|---|---|---|---|---|---|
-| **5** | 3 / 1,5 / 0,5 | 2 / 2 / 1 | 1,5 / 2,5 / 1 | 1 / 3 / 1 | Sito a inizio dicembre 2027 invece del 1 luglio (stima del ROADMAP del 10/11/2026, senza quota di mercato); un solo cruciverba ogni 2 settimane; L2 slitta al 2028 |
-| **7** (piano del 10/11/2026, superato) | 4 / 2,5 / 0,5 | 3 / 3 / 1 | 2 / 3,5 / 1,5 | 1,5 / 4 / 1,5 | Sito il 1 settembre 2027 invece del 1 luglio, soglie da G2 in poi 2 mesi più tardi; circa 2 cruciverba a settimana nell'anno 2 invece di 4 |
+| Piano | Effetto |
+|---|---|
+| Picco di 4 ore invece di 6 | Sito online il 28 agosto 2028 |
+| Nessun picco di altri progetti nel primo semestre 2027 | G1 il 18 aprile 2027 e date anticipate di circa 5 settimane |
+| Secondo picco di 6 settimane al lancio | Sito anticipato di circa 3 mesi |
 
 Regola: **quando le ore scendono si taglia prima lo sviluppo nuovo, poi i contatti, e per ultima la cadenza del gioco del giorno**. Il pubblico perdona una funzione in meno, non un giorno senza gioco.
 
@@ -519,9 +521,9 @@ Raccomandazione, non vincolo: un solo codice con tre superfici (Studio, Sito, Ad
 
 ## 16. Domande aperte per il proprietario
 
-1. **Soglia di reddito**: confermi 800 € netti al mese a novembre 2028 come "continua" e 400 € come "fermati"? Se il tuo numero è un altro, va scritto ora, perché tutte le soglie intermedie ne derivano.
+1. **Soglia di reddito**: confermi 800 € netti al mese ad aprile 2030 (decisione del 02/01/2027) come "continua" e 400 € come "fermati"? Se il tuo numero è un altro, va scritto ora, perché tutte le soglie intermedie ne derivano.
 2. **Cessione dei diritti**: sei disposto a vendere giochi in esclusiva, a un prezzo doppio, sapendo che escono per sempre dal tuo catalogo? Oppure solo licenze non esclusive?
-3. **Posizione fiscale e vincoli**: puoi svolgere un'attività commerciale (partita IVA o prestazioni occasionali) e ci sono vincoli contrattuali con altre attività che svolgi? Va chiarito prima della prima vendita, prevista ad aprile 2027.
+3. **Posizione fiscale e vincoli**: puoi svolgere un'attività commerciale (partita IVA o prestazioni occasionali) e ci sono vincoli contrattuali con altre attività che svolgi? Va chiarito prima della prima vendita, prevista a ottobre 2028. La partita IVA va comunicata al datore di lavoro all'avvio.
 4. **Firma**: pubblichi con il tuo nome o con uno pseudonimo? Lo pseudonimo va bene, ma deve essere collegato a te nel registro.
 5. **Format originali**: hai già 2-3 idee di nuovi giochi da mettere nella prova 2? Se no, il primo trimestre comprende anche un'ora a settimana per idearli.
 6. **Budget**: confermi circa 2.300 € per i primi 12 mesi, con un tetto massimo di 4.200 €? Vale anche se il tuo abbonamento agli strumenti di sviluppo con agenti AI è già pagato per altri motivi.
