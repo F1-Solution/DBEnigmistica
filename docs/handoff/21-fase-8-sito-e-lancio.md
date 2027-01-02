@@ -11,9 +11,9 @@ Preparare il lancio del Sito pubblico e dell'Admin. Scegliere il marchio, il dom
 
 ## Scadenza
 
-- **10 settembre 2027:** controllo della coda. Segnale di rischio: meno di 40 Giochi approvati. In tal caso la ROADMAP prevede un lancio con un gioco breve al giorno.
-- **11 ottobre 2027:** lancio del Sito (limite: 1 dicembre 2027). Decidi prima di questa data.
-- **13 giugno 2027:** se il parere legale non è arrivato, il lancio resta fermo (file 04).
+- **10 giugno 2028:** controllo della coda. Segnale di rischio: meno di 40 Giochi approvati. In tal caso la ROADMAP prevede un lancio con un gioco breve al giorno.
+- **10 luglio 2028:** lancio del Sito (limite: 15 settembre 2028). Decidi prima di questa data.
+- **13 settembre 2027:** se il parere legale non è arrivato, il lancio resta fermo (file 04).
 
 ## Tempo stimato
 
@@ -33,7 +33,7 @@ Circa 20 ore, più circa 15 ore di contenuti per riempire la coda (ROADMAP, fase
 4. Approva privacy e termini, come scritti dal legale. Passo da dettagliare.
 5. Recluta il gruppo di prova: 20-30 persone over 65 che usano il telefono (prova 2). Passo da dettagliare.
 6. Approva 60 Giochi in coda. Passo da dettagliare.
-7. Decidi il lancio per l'11 ottobre 2027 (limite 1 dicembre 2027). Decidi con la skill `grill-with-ui`.
+7. Decidi il lancio per il 10 luglio 2028 (limite 15 settembre 2028). Decidi con la skill `grill-with-ui`.
 
 ## Verifica finale
 

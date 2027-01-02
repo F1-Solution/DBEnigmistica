@@ -5,11 +5,11 @@
 
 ## Scopo
 
-Decidere se la soglia G1 è superata sulla base della prova 1. Il piano commerciale fissa questa decisione al 28 febbraio 2027.
+Decidere se la soglia G1 è superata sulla base della prova 1. La decisione è al 31 maggio 2027 (ripianificata il 02/01/2027).
 
 ## Scadenza
 
-**28 febbraio 2027.**
+**31 maggio 2027.** La misura finisce il 16 maggio.
 
 ## Tempo stimato
 
@@ -46,7 +46,7 @@ Con meno di 10 candidati per famiglia, il rapporto mostra "misura indicativa". R
 
 4. Scegli l'esito. Decidi tra tre esiti:
    - **continua**: le soglie sono superate.
-   - **cambia**: le soglie non sono superate. La ROADMAP prevede una nuova misura entro il 30 aprile 2027, sul prototipo migliorato.
+   - **cambia**: le soglie non sono superate. La ROADMAP prevede una nuova misura entro il 30 giugno 2027, sul prototipo migliorato.
    - **fermati**: come da piano commerciale, si ferma la strategia commerciale. Le fasi 2-5 proseguono solo per uso personale. Le fasi 6-9 si annullano.
    Risultato: Hai un esito.
 
@@ -67,8 +67,8 @@ Con meno di 10 candidati per famiglia, il rapporto mostra "misura indicativa". R
 ## Cosa sblocca
 
 - Con "continua": il piano prosegue come da ROADMAP, fasi 2-9.
-- Con "cambia": nuova misura entro il 30 aprile 2027.
+- Con "cambia": nuova misura entro il 30 giugno 2027.
 - Con "fermati": il piano commerciale cambia. Il file 23 va rivisto.
 
 ---
-Fonti: `ROADMAP.md`, fase 1b, "Obiettivo" e "Criteri di accettazione" 6; sezione 5.3 (soglia G1, esito "cambia" e "fermati"); sezione 7, decisione del 28 febbraio 2027 come da piano commerciale; `docs/business/05-piano-commerciale.md`, sezione 8.2 (soglie "continua / cambia / fermati").
+Fonti: `ROADMAP.md`, fase 1b, "Obiettivo" e "Criteri di accettazione" 6; sezione 5.3 (soglia G1, esito "cambia" e "fermati"); sezione 7, decisione del 31 maggio 2027; `docs/business/05-piano-commerciale.md`, sezione 8.2 (soglie "continua / cambia / fermati").

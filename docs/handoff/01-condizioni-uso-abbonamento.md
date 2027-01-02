@@ -9,8 +9,8 @@ Verificare se l'abbonamento Claude consente l'uso non interattivo di Claude Code
 
 ## Scadenza
 
-- **10 gennaio 2027** per l'abbonamento. Ripianificata il 02/01/2027 (prima 6 dicembre 2026, `docs/fase-1b-decisioni.md`).
-- Per i piani gratuiti: prima dell'ondata 1.4, cioè dal 1 marzo 2027. Vedi il file 09.
+- **17 gennaio 2027** per l'abbonamento. Ripianificata il 02/01/2027 (prima 6 dicembre 2026, `docs/fase-1b-decisioni.md`).
+- Per i piani gratuiti: prima dell'ondata 1.4, cioè dopo G1 (31 maggio 2027). Vedi il file 09.
 
 ## Tempo stimato
 

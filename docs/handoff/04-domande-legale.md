@@ -1,6 +1,6 @@
 # 04 - Domande al legale
 
-**Stato:** Studio legale scelto il 14/12/2026; materiali inviati entro il 28/12/2026; parere atteso il 15/01/2027
+**Stato:** Studio legale scelto il 14/12/2026; materiali inviati entro il 28/12/2026; parere atteso il 15/01/2027, da leggere entro il 24/01/2027
 **Fase:** 0 (azione con scadenza), poi fasi 1, 6, 7 e 8
 
 ## Scopo
@@ -10,8 +10,8 @@ Scegliere il legale e inviargli le domande scritte. Le risposte decidono l'inter
 ## Scadenze
 
 - **28 dicembre 2026**: invio dei materiali allo studio 2 (ROADMAP, fase 0).
-- **15 gennaio 2027**: parere scritto atteso, prima dell'ondata 1.3 (18 gennaio).
-- **13 giugno 2027**: ultima data utile. Dopo questa data il lancio resta fermo (ROADMAP, rischio 4).
+- **15 gennaio 2027**: parere scritto atteso, da leggere entro il 24 gennaio. L'ondata 1.3 parte solo dopo il parere e dopo G1.
+- **13 settembre 2027**: ultima data utile. Dopo questa data il lancio resta fermo (ROADMAP, rischio 4).
 
 ## Tempo stimato
 

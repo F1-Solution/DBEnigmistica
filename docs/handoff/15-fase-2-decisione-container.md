@@ -11,7 +11,7 @@ Decidere se Claude Code gira nel container dello Studio. La decisione dipende da
 
 ## Scadenza
 
-Entro la chiusura della fase 2, stimata all'**11 aprile 2027**.
+Entro la chiusura della fase 2, stimata al **13 giugno 2027**.
 
 ## Tempo stimato
 

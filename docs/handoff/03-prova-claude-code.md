@@ -9,7 +9,7 @@ Verificare sul PC Windows del proprietario che Claude Code legge una pagina PNG 
 
 ## Scadenza
 
-**17 gennaio 2027.** Ripianificata il 02/01/2027: la verifica del file 01 viene prima, entro il 10 gennaio.
+**31 gennaio 2027.** Ripianificata il 02/01/2027: la verifica del file 01 viene prima, entro il 17 gennaio.
 
 ## Tempo stimato
 
