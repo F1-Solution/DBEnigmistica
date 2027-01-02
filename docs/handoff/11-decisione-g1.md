@@ -9,7 +9,7 @@ Decidere se la soglia G1 è superata sulla base della prova 1. La decisione è a
 
 ## Scadenza
 
-**31 maggio 2027.** La misura finisce il 16 maggio.
+**31 maggio 2027.** La misura finisce il 2 maggio.
 
 ## Tempo stimato
 

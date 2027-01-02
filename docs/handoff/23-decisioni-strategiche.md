@@ -15,16 +15,16 @@ Ogni decisione ha una scadenza propria. La colonna "Fonte" indica se la data vie
 
 | Domanda | Decisione | Scadenza | Fonte |
 |---|---|---|---|
-| ROADMAP 4 | Proposte a freddo ai compratori | Prima della fase 8 (dal 6 marzo 2028) | Proposta (la ROADMAP dice "prima della fase 8") |
-| ROADMAP 5 | G6 a 800 € il 30 apr 2030; nessuna stima aggiornata a 24 mesi | 31 maggio 2027 (G1), controllo della soglia | ROADMAP (decisione del 02/01/2027) |
+| ROADMAP 4 | Proposte a freddo ai compratori | Prima della fase 8 (dal 18 ottobre 2027) | Proposta (la ROADMAP dice "prima della fase 8") |
+| ROADMAP 5 | G6 a 800 € il 31 ott 2029; nessuna stima aggiornata a 24 mesi | 31 maggio 2027 (G1), controllo della soglia | ROADMAP (decisione del 02/01/2027) |
 | Piano, sezione 16, domanda 1 | Soglia di reddito | Subito: le soglie intermedie ne derivano | Piano commerciale |
 | Piano, sezione 16, domanda 2 | Cessione in esclusiva o licenze non esclusive | Prima della fase 9, dove nasce la gestione delle vendite | Proposta |
-| Piano, sezione 16, domanda 3 | Posizione fiscale | Prima della prima vendita, ott 2028 | ROADMAP (sezione 7, domanda 11) |
+| Piano, sezione 16, domanda 3 | Posizione fiscale | Prima della prima vendita, apr 2028 | ROADMAP (sezione 7, domanda 11) |
 | Piano, sezione 16, domanda 4 | Firma: nome o pseudonimo | Prima della fase 8 | Proposta |
-| Piano, sezione 16, domanda 5 | Idee di format | Fase 7, entro il 19 dicembre 2027 | ROADMAP (fase 7) |
+| Piano, sezione 16, domanda 5 | Idee di format | Fase 7, entro il 7 novembre 2027 | ROADMAP (fase 7) |
 | Piano, sezione 16, domanda 6 | Budget dei primi 12 mesi | Da fissare con il proprietario | Non fissata nelle fonti |
 
-NOTA: Il piano commerciale indica la prima vendita per aprile 2027. La ROADMAP la sposta a ottobre 2028 (L1). La scadenza usata è ottobre 2028.
+NOTA: Il piano commerciale indica la prima vendita per aprile 2027. La ROADMAP la sposta ad aprile 2028 (L1). La scadenza usata è aprile 2028.
 
 ## Tempo stimato
 

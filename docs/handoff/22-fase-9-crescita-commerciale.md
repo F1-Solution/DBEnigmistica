@@ -11,7 +11,7 @@ Scegliere l'ordine di priorità tra esportazione KDP e Lettore incorporabile. Pr
 
 ## Scadenza
 
-Chiusura della fase 9, stimata a **ottobre 2028** (ago - ott 2028, dopo il lancio). La prima ondata è l'esportazione KDP; il libro per Natale 2028 si fa solo se 100 giochi approvati e l'esportazione sono pronti entro il 15 novembre 2028.
+Chiusura della fase 9, stimata ad **aprile 2028** (feb - apr 2028, dopo il lancio). La prima ondata è l'esportazione KDP; il libro per Natale 2028 si fa solo se 100 giochi approvati e l'esportazione sono pronti entro il 15 novembre 2028.
 
 ## Tempo stimato
 
