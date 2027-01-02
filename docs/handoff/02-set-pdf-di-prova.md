@@ -9,7 +9,7 @@ Fornire le Riviste in PDF che servono a costruire il Set di riferimento. Il Set 
 
 ## Scadenza
 
-7 dicembre 2026 (ROADMAP, domanda 14).
+17 gennaio 2027 (ROADMAP, domanda 14).
 
 ## Tempo stimato
 

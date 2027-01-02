@@ -9,7 +9,7 @@ Revisionare 5 candidati per ciascuna delle sei famiglie, con il cronometro. La p
 
 ## Scadenza
 
-- **Inizio:** 18 gennaio 2027.
+- **Inizio:** 25 gennaio 2027.
 - **Fine:** 21 febbraio 2027.
 
 ## Tempo stimato

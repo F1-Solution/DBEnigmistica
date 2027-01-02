@@ -1,6 +1,6 @@
 # 13 - Regressione locale sul Set di riferimento e allegato alla release
 
-**Stato:** Da fare. Prima prova entro il 27/11/2026 sul Set sintetico; rilancio dopo il ricalcolo del 2/12/2026, senza nuova approvazione.
+**Stato:** Da fare. Prima prova entro il 27/11/2026 sul Set sintetico; rilancio entro il 24 gennaio 2027, senza nuova approvazione.
 **Fase:** 1 e tutte le fasi successive con una release
 
 ## Scopo
@@ -10,9 +10,9 @@ Eseguire la regressione sul Set di riferimento, sul PC del proprietario, prima d
 ## Scadenza
 
 - Prima prova: entro il 27/11/2026 (scaduta), sul Set sintetico.
-- Rilancio: entro il 6/12/2026 (scaduta), dopo il ricalcolo del 2/12.
+- Rilancio: entro il 24 gennaio 2027 (ripianificata il 02/01/2027, prima 6/12/2026).
 - Prima di ogni release.
-- Per la release `v0.2.0`: entro il 7 febbraio 2027.
+- Per la release `v0.2.0`: entro il 21 marzo 2027.
 
 ## Tempo stimato
 
@@ -98,7 +98,7 @@ $LASTEXITCODE
 ## Cosa sblocca
 
 - La release (file 24). Senza il rapporto la fase non si chiude.
-- La chiusura della fase 1, dopo il rilancio entro il 6/12/2026.
+- La chiusura della fase 1, dopo il rilancio entro il 24 gennaio 2027.
 
 ---
 Fonti: `ROADMAP.md`, sezione 1.3 (eccezione alla regola GitHub Actions, ADR 008) e fase 1 ("Dal proprietario" e criterio di accettazione 5); `.planning/phases/1/preparazione-1.2.md`, sezioni 1.3 (D6) e 7; `scripts/regressione-locale.ps1` (parametri e codici d'uscita); `docs/CI.md`, sezione "Creare una versione".

@@ -9,7 +9,7 @@ Approvare le regole delle Tipologie del prototipo. Scrivere i brief tipo per la 
 
 ## Scadenza
 
-**3 gennaio 2027** per i brief corretti (decisione D1b-7). Il prototipo è pronto verso il 10 gennaio 2027. Il collaudo (file 07) deve chiudersi entro il 17 gennaio.
+**17 gennaio 2027** per i brief corretti (decisione D1b-7). Il prototipo è pronto entro il 24 gennaio 2027 (limite 31 gennaio). Il collaudo (file 07) deve chiudersi entro il 24 gennaio.
 
 ## Tempo stimato
 

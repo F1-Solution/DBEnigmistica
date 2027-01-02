@@ -1,6 +1,6 @@
 # 05 - Approvazione delle regole delle quattro Tipologie della fase 1
 
-**Stato:** In attesa. Le bozze arrivano entro il 27/11/2026 dalla ondata 1.2.
+**Stato:** In attesa dell'approvazione, entro il 10 gennaio 2027 (ripianificata il 02/01/2027).
 **Fase:** 1
 
 ## Scopo
@@ -9,7 +9,7 @@ Approvare il testo delle regole di quattro Tipologie: `cruciverba-classico`, `an
 
 ## Scadenza
 
-Le bozze arrivano entro il 27/11/2026. L'approvazione di tutte e 4 le regole è entro il **4 dicembre 2026**. La ondata 1b.2 aspetta almeno le regole di `cruciverba-classico` e `anagramma`.
+Le bozze arrivano entro il 27/11/2026. L'approvazione di tutte e 4 le regole è entro il **10 gennaio 2027**. La ondata 1b.2 aspetta almeno le regole di `cruciverba-classico` e `anagramma`.
 
 ## Tempo stimato
 

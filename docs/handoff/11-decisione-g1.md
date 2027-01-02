@@ -46,7 +46,7 @@ Con meno di 10 candidati per famiglia, il rapporto mostra "misura indicativa". R
 
 4. Scegli l'esito. Decidi tra tre esiti:
    - **continua**: le soglie sono superate.
-   - **cambia**: le soglie non sono superate. La ROADMAP prevede una nuova misura entro il 31 marzo 2027, sul prototipo migliorato.
+   - **cambia**: le soglie non sono superate. La ROADMAP prevede una nuova misura entro il 30 aprile 2027, sul prototipo migliorato.
    - **fermati**: come da piano commerciale, si ferma la strategia commerciale. Le fasi 2-5 proseguono solo per uso personale. Le fasi 6-9 si annullano.
    Risultato: Hai un esito.
 
@@ -67,7 +67,7 @@ Con meno di 10 candidati per famiglia, il rapporto mostra "misura indicativa". R
 ## Cosa sblocca
 
 - Con "continua": il piano prosegue come da ROADMAP, fasi 2-9.
-- Con "cambia": nuova misura entro il 31 marzo 2027.
+- Con "cambia": nuova misura entro il 30 aprile 2027.
 - Con "fermati": il piano commerciale cambia. Il file 23 va rivisto.
 
 ---
