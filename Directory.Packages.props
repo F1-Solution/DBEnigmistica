@@ -28,7 +28,7 @@
     <PackageVersion Include="PDFiumCore" Version="157.0.8100" />
     <PackageVersion Include="Serilog.Extensions.Hosting" Version="10.0.0" />
     <PackageVersion Include="Serilog.Sinks.Console" Version="6.1.2" />
-    <PackageVersion Include="Spectre.Console" Version="0.57.2" />
+    <PackageVersion Include="Spectre.Console" Version="0.58.0" />
     <PackageVersion Include="System.CommandLine" Version="2.0.16" />
     <PackageVersion Include="Testcontainers.PostgreSql" Version="4.17.0" />
     <PackageVersion Include="xunit" Version="2.9.3" />
