@@ -7,7 +7,7 @@
     <PackageVersion Include="bblanchon.PDFium.Linux" Version="160.0.8193" />
     <PackageVersion Include="bblanchon.PDFium.Win32" Version="160.0.8193" />
     <PackageVersion Include="coverlet.collector" Version="10.1.1" />
-    <PackageVersion Include="Corvus.Text.Json.Validator" Version="5.8.19" />
+    <PackageVersion Include="Corvus.Text.Json.Validator" Version="5.8.20" />
     <PackageVersion Include="FluentAssertions" Version="6.12.2" />
     <PackageVersion Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.16" />
     <PackageVersion Include="Microsoft.EntityFrameworkCore.Relational" Version="10.0.16" />
