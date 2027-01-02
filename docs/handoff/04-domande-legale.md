@@ -11,7 +11,7 @@ Scegliere il legale e inviargli le domande scritte. Le risposte decidono l'inter
 
 - **28 dicembre 2026**: invio dei materiali allo studio 2 (ROADMAP, fase 0).
 - **15 gennaio 2027**: parere scritto atteso, da leggere entro il 24 gennaio. L'ondata 1.3 parte solo dopo il parere e dopo G1.
-- **13 settembre 2027**: ultima data utile. Dopo questa data il lancio resta fermo (ROADMAP, rischio 4).
+- **9 agosto 2027**: ultima data utile. Dopo questa data il lancio resta fermo (ROADMAP, rischio 4).
 
 ## Tempo stimato
 

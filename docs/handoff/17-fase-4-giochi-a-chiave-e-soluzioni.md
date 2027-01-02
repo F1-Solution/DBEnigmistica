@@ -12,7 +12,7 @@ Confermare il significato di "giochi a chiave". Fornire pagine di crittografie e
 ## Scadenza
 
 - **27 giugno 2027:** conferma dell'interpretazione di "giochi a chiave" (domanda 3 della ROADMAP).
-- **1 agosto 2027:** chiusura della fase 4, stimata.
+- **4 luglio 2027:** chiusura della fase 4, stimata.
 
 ## Tempo stimato
 

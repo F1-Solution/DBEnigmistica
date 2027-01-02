@@ -3,7 +3,7 @@
 Documento 05 della serie business. Data: 10 novembre 2026. Autore: Product Manager.
 Input letti per intero: documenti 01 (ricerca di mercato), 02 (strategia e competitor), 03 (posizionamento e prezzi), 04 (duello strategico), `docs/VALUTAZIONE-STATO-ATTUALE.md`, `docs/PROMPT-INIZIALE.md`, `docs/giochi_enigmistici.md`, più le decisioni del proprietario.
 Destinatari: il proprietario (decisione) e il team tecnico (ridisegno delle fasi).
-*Ricalcolo del 02/01/2027 (agenti per il codice; 2 ore umane a settimana del proprietario, con un picco di 6 ore per 6 settimane dal 10/05/2027; 50 EUR l'ora umana): ore, pareggio, scenari e prove usano questo modello. Le date di calendario di questo documento, dove non diversamente indicato, sono quelle del piano originale e sono superate: le date valide sono in `ROADMAP.md`, sezione 5.*
+*Ricalcolo R6 del 02/01/2027 (agenti per il codice; 2 ore umane a settimana del proprietario, con due picchi di 6 ore, 10/05-20/06/2027 e 1/11-12/12/2027; 50 EUR l'ora umana): ore, pareggio, scenari e prove usano questo modello. Le date di calendario di questo documento, dove non diversamente indicato, sono quelle del piano originale e sono superate: le date valide sono in `ROADMAP.md`, sezione 5.*
 
 **Convenzioni**
 - **[D1]...[D4]**: dato preso dai documenti 01-04, che riportano la fonte originale. **[VT]**: dalla valutazione tecnica.
@@ -20,7 +20,7 @@ Destinatari: il proprietario (decisione) e il team tecnico (ridisegno delle fasi
 2. **Ricavi in ordine di priorità**: fornitura di giochi a chi li pubblica (a pezzo e "gioco del giorno" in licenza con lettore incorporabile), poi raccolte e libri, poi abbonamento solo oltre una soglia. Esclusi: archivio per editori, pubblicità, licenza del motore.
 3. **Il pezzo critico è il Motore di creazione**: entro la soglia G1 (31 maggio 2027) deve portare la revisione di un gioco breve sotto i 20 minuti. Se non ci riesce, la strategia non regge.
 4. **MVP** (dicembre 2026-febbraio 2027, sito online a marzo 2027): Motore di creazione e Studio per 3 tipologie, lettore accessibile, sito con gioco del giorno e newsletter, Admin minimo, registro di provenienza e del contributo umano.
-5. **Ore** (2 umane a settimana, picco di 6 per 6 settimane dal 10/05/2027; il codice lo scrivono gli agenti): circa 160 ore fino al lancio, cioè 21 di revisione, 38,5 di prove, 78,5 di campo e 22 di marketing.
+5. **Ore** (2 umane a settimana, 6 nei picchi 10/05-20/06/2027 e 1/11-12/12/2027; il codice lo scrivono gli agenti): circa 160 ore fino al lancio, cioè 21 di revisione, 38,5 di prove, 78,5 di campo e 22 di marketing.
 6. **Soglie**: M3 tempo di revisione; M6 300 iscritti e 25% di ritorno settimanale; M9 prima vendita a un compratore; ricavi netti mensili di almeno 200 € a M12, 450 € a M18 e 800 € a M24. Sotto 400 € a M24 ci si ferma.
 7. **Budget dei primi 12 mesi**: circa 2.300 € (intervallo 1.100-4.200). La voce che non si taglia è il parere legale.
 8. **Prezzi di fornitura stimati** (nessun dato italiano trovato): 25 € un gioco breve, 75 € un cruciverba medio, 150 € uno grande, 49-99 € al mese il gioco del giorno in licenza. I riferimenti USA vanno da 50 a 750 dollari a gioco [F1-F4].
@@ -35,7 +35,7 @@ Destinatari: il proprietario (decisione) e il team tecnico (ridisegno delle fasi
 - **Concorrenza** [D2]: il Corriere regala 7 giochi quotidiani e vende l'abbonamento solo giochi a 5 € il primo anno, poi a 24,99 € l'anno. Keesing e Amuse Labs vendono piattaforme di giochi agli editori, ma non coprono le tipologie italiane.
 - **Vincolo legale** [D2]: i giochi delle riviste non si ripubblicano. Per la legge 132/2025 un'opera fatta con l'AI è tutelata solo se è frutto del lavoro intellettuale di una persona.
 - **Stato tecnico** [VT]: nulla funziona in produzione. Il progetto .NET compila, ma la pipeline PDF restituisce pagine bianche e non esiste un lettore web. Si possono riusare il modello di dominio, il database e il catalogo delle tipologie.
-- **Proprietario** [P]: lavora da solo, 2 ore umane a settimana con un picco di 6 a maggio-giugno 2027, e il codice lo scrivono gli agenti (decisione del 02/01/2027), senza contatti con editori né autori partner. Vuole un reddito integrativo entro 24 mesi, con soglie di arresto. Mette al centro la creazione di giochi originali e di nuovi format con assistenza AI.
+- **Proprietario** [P]: lavora da solo, 2 ore umane a settimana con due picchi di 6 a maggio-giugno e a novembre-dicembre 2027, e il codice lo scrivono gli agenti (decisione del 02/01/2027), senza contatti con editori né autori partner. Vuole un reddito integrativo entro 24 mesi, con soglie di arresto. Mette al centro la creazione di giochi originali e di nuovi format con assistenza AI.
 
 ---
 
@@ -84,7 +84,7 @@ Nel documento 04 questa è la "Strategia A modificata" (sezioni 3 e 8.3). A perd
 
 | Tema | Valori in conflitto | Scelta |
 |---|---|---|
-| Ore disponibili | 460 l'anno, cioè 10 a settimana [D3]; 250 in sei mesi [D4] | **2 ore umane a settimana** (picco di 6 per 6 settimane nel 2027), circa 160 fino al lancio, mercato compreso; il codice lo scrivono gli agenti. Sezione 11 con le varianti |
+| Ore disponibili | 460 l'anno, cioè 10 a settimana [D3]; 250 in sei mesi [D4] | **2 ore umane a settimana** (due picchi di 6 per 6 settimane nel 2027), circa 160 fino al lancio, mercato compreso; il codice lo scrivono gli agenti. Sezione 11 con le varianti |
 | Valore dell'ora | 35 € [D3] | **50 €** dal 01/12/2026 [P]: vale per i prezzi minimi, il pareggio e la lettura delle soglie |
 | Tempo di revisione per gioco | 12 minuti breve, 45 cruciverba [D3]; 20-45 minuti [D4] | Obiettivo 15-20 minuti per un gioco breve e 45 per un cruciverba medio; la prova 1 sostituisce le stime con misure |
 | Giochi nuovi a settimana | 7-15 [D1]; 11 [D3]; 5-10 [D4] | **7 brevi** (uno al giorno) più **1 cruciverba medio ogni 2 settimane** sul sito, più la produzione inedita per la vendita |
@@ -175,7 +175,7 @@ Ricavi netti mensili, cioè dopo IVA e commissioni.
 | **Margine** | circa -50 € | **circa 740 €** | circa 2.200 € |
 | Esito alla soglia di M24 (sezione 8) | fermarsi | continuare, di poco | continuare e investire |
 
-Lo scenario ottimista non comprende la vendita di un format di successo: è un'opzione, non un piano. Con 2 ore a settimana, cioè circa 8,7 al mese, il margine del caso base vale circa 85 € per ora umana, sopra i 50 € a cui si valorizza; il dato vale solo se i volumi di L1 e L3 stanno nelle ore disponibili, e a 2 ore non è garantito. Lo scenario base (890 €) presuppone 21 mesi di Sito: si raggiunge verso l'aprile 2030. A M24 (novembre 2028) il Sito avrà circa 4,5 mesi di vita. L1 sale da 250 a 310 € perché i prezzi della sezione 5.2 salgono del 25%, a volumi invariati; le altre linee hanno prezzi di mercato e non cambiano.
+Lo scenario ottimista non comprende la vendita di un format di successo: è un'opzione, non un piano. Con 2 ore a settimana, cioè circa 8,7 al mese, il margine del caso base vale circa 85 € per ora umana, sopra i 50 € a cui si valorizza; il dato vale solo se i volumi di L1 e L3 stanno nelle ore disponibili, e a 2 ore non è garantito. Lo scenario base (890 €) presuppone 21 mesi di Sito: si raggiunge verso l'ottobre 2029. A M24 (novembre 2028) il Sito avrà circa 10,5 mesi di vita. L1 sale da 250 a 310 € perché i prezzi della sezione 5.2 salgono del 25%, a volumi invariati; le altre linee hanno prezzi di mercato e non cambiano.
 
 ---
 
@@ -261,7 +261,7 @@ Lo scenario ottimista non comprende la vendita di un format di successo: è un'o
 - Il documento 02 chiedeva 15.000 € contrattualizzati al mese 12. Il documento 04 chiedeva 500 iscritti e un pilota al mese 4.
 - Le mie soglie sono più basse perché il proprietario parte senza contatti, con poche ore e senza servizio agli editori.
 - Sono più severe in un punto: fermano tutto già a M3 se il motore non funziona, perché senza motore la strategia non ha basi.
-- Con 2 ore umane a settimana e l'ora a 50 € (ricalcolo del 02/01/2027) le soglie in euro non cambiano, perché sono l'obiettivo del proprietario (domanda aperta 1). Cambia la parte di tempo che pagano: circa 8,7 ore al mese valgono circa 430 €, meno degli 800 € di G6. Il pareggio a costo pieno è di circa 580 € al mese con i costi vivi. G6 è al 30 aprile 2030 con 800 €, e il controllo della soglia resta a G1. Le date valide delle soglie (G1 il 31 maggio 2027, G2 e G3 il 31 ottobre 2028, G4 il 30 aprile 2029, G5 il 31 ottobre 2029) sono in `ROADMAP.md`, sezione 5.3; le date della tabella sono quelle del piano originale, superate.
+- Con 2 ore umane a settimana e l'ora a 50 € (ricalcolo del 02/01/2027) le soglie in euro non cambiano, perché sono l'obiettivo del proprietario (domanda aperta 1). Cambia la parte di tempo che pagano: circa 8,7 ore al mese valgono circa 430 €, meno degli 800 € di G6. Il pareggio a costo pieno è di circa 580 € al mese con i costi vivi. G6 è al 31 ottobre 2029 con 800 €, e il controllo della soglia resta a G1. Le date valide delle soglie (G1 il 31 maggio 2027, G2 e G3 il 30 aprile 2028, G4 il 31 ottobre 2028, G5 il 30 aprile 2029) sono in `ROADMAP.md`, sezione 5.3; le date della tabella sono quelle del piano originale, superate.
 
 ---
 
@@ -272,11 +272,11 @@ Periodi ripianificati il 02/01/2027 (`ROADMAP.md`, sezione 5.4). Le diciture M3 
 | # | Prova | Periodo | Ore | Euro | Misura | Soglia |
 |---|---|---|---|---|---|---|
 | 0 | **Parere legale** (prerequisito) | dic 2026 - gen 2027 | 3 | 500-1.000 € | Risposte scritte alle domande della sezione 12, rischio 2 | Nessun sito online prima del parere |
-| 1 | **Costo di creazione**: il proprietario genera e rivede 5 candidati per ciascuna delle 6 famiglie, cronometrando | 15 mar - 16 mag 2027 | 14 | 0 € di API (abbonamento Claude) | Minuti mediani di revisione, quota accettata, errori trovati da un secondo controllo | G1 |
-| 2 | **Gradimento del formato**: gruppo di 20-30 persone, almeno metà sopra i 55 anni, gioca alla cieca 2-3 candidati per il gioco del giorno e il format | giu 2028 | 6 | 0 € | Completamento, tempo, voto da 1 a 5, "lo rigiocheresti domani?" | Si sceglie il formato con il completamento più alto e un voto di almeno 3,5 |
-| 3 | **Abitudine**: sito online con gioco del giorno, condivisione e newsletter | lug - ott 2028 | 20 (canali e comunità) | 0-150 € di promozione | Iscritti, ritorno settimanale, partite completate | G2 |
-| 4 | **Disponibilità a pagare dei solutori**: raccolta PDF da 50 giochi a 4,99 € e questionario sul prezzo (almeno 60 risposte) | ago - ott 2028 | 8 | 0-30 € | Vendite, conversione dalla newsletter, prezzo "troppo caro" mediano | Almeno 25 vendite; il questionario fissa il prezzo di L4 (regola del documento 03, esperimento 1) |
-| 5 | **Disponibilità a pagare dei compratori**: campionario di 20 giochi, listino, dossier di paternità e demo; prime 10 proposte | ago 2028 (poi fino a ottobre 2028) | 12 entro M6 | 0 € | Risposte, richieste di prezzo, obiezioni | Entro M6: almeno 2 risposte su 10. Poi G3 |
+| 1 | **Costo di creazione**: il proprietario genera e rivede 5 candidati per ciascuna delle 6 famiglie, cronometrando | 15 mar - 2 mag 2027 | 14 | 0 € di API (abbonamento Claude) | Minuti mediani di revisione, quota accettata, errori trovati da un secondo controllo | G1 |
+| 2 | **Gradimento del formato**: gruppo di 20-30 persone, almeno metà sopra i 55 anni, gioca alla cieca 2-3 candidati per il gioco del giorno e il format | dic 2027 | 6 | 0 € | Completamento, tempo, voto da 1 a 5, "lo rigiocheresti domani?" | Si sceglie il formato con il completamento più alto e un voto di almeno 3,5 |
+| 3 | **Abitudine**: sito online con gioco del giorno, condivisione e newsletter | gen - apr 2028 | 20 (canali e comunità) | 0-150 € di promozione | Iscritti, ritorno settimanale, partite completate | G2 |
+| 4 | **Disponibilità a pagare dei solutori**: raccolta PDF da 50 giochi a 4,99 € e questionario sul prezzo (almeno 60 risposte) | feb - apr 2028 | 8 | 0-30 € | Vendite, conversione dalla newsletter, prezzo "troppo caro" mediano | Almeno 25 vendite; il questionario fissa il prezzo di L4 (regola del documento 03, esperimento 1) |
+| 5 | **Disponibilità a pagare dei compratori**: campionario di 20 giochi, listino, dossier di paternità e demo; prime 10 proposte | feb 2028 (poi fino ad aprile 2028) | 12 entro M6 | 0 € | Risposte, richieste di prezzo, obiezioni | Entro M6: almeno 2 risposte su 10. Poi G3 |
 | | **Totale nei primi 6 mesi** | | **circa 63 ore** (dentro le ore di contenuti e mercato) | **500-1.180 €** | | |
 
 *Aggiornato il 20/11/2026 per allinearsi al ROADMAP: la prova 1 misura sei famiglie con 5 candidati ciascuna, senza spesa API (abbonamento Claude). Le ore passano da 15 a 14, come nella fase 1b (`docs/fase-1b-decisioni.md`).*
@@ -306,7 +306,7 @@ Obiettivi [S]: 800 a settimana a M6, 2.500 a M12, 8.000 a M24.
 Il codice lo scrivono gli agenti. Al proprietario restano la revisione (0,75 h, tra 0,5 e 1, per ogni blocco di circa 20 ore-equivalenti, chiuso con build e test verdi e un riepilogo), le prove, il lavoro di campo e il marketing.
 La revisione dei giochi non si delega, perché è proprio il contributo umano che li rende tutelabili.
 
-**Piano base: 2 ore umane a settimana** (decisione del proprietario del 02/01/2027), con un picco di 6 ore per 6 settimane dal 10/05/2027. Fino al lancio sono circa 160 ore (153-167):
+**Piano base: 2 ore umane a settimana** (decisione del proprietario del 02/01/2027), garantite anche nei picchi degli altri progetti, e 6 ore in due picchi: 10/05-20/06/2027 e 1/11-12/12/2027. Fino al lancio sono circa 160 ore (153-167):
 
 | Voce | Ore |
 |---|---|
@@ -316,7 +316,7 @@ La revisione dei giochi non si delega, perché è proprio il contributo umano ch
 | Marketing (4 di contenuti, 10 di presenza, 8 nel mese del lancio) | 22 |
 | **Totale** | **160** |
 
-Le ore mese per mese e i picchi degli altri progetti sono in `ROADMAP.md`, sezione 5.2.
+Le ore mese per mese e i picchi sono in `ROADMAP.md`, sezione 5.2.
 
 **Verifica di capacità** (dopo il lancio): a 2 ore a settimana (120 minuti) il gioco del giorno, 7 × 15 minuti = 105 minuti, lascia 15 minuti per tutto il resto. **Non regge** insieme a fornitura, marketing e manutenzione, e con G1 a 20 minuti (140 minuti) non regge nemmeno il solo gioco del giorno. Le ore dopo il lancio vanno ridecise prima del lancio.
 
@@ -324,9 +324,10 @@ Le ore mese per mese e i picchi degli altri progetti sono in `ROADMAP.md`, sezio
 
 | Piano | Effetto |
 |---|---|
-| Picco di 4 ore invece di 6 | Sito online il 28 agosto 2028 |
-| Nessun picco di altri progetti nel primo semestre 2027 | G1 il 18 aprile 2027 e date anticipate di circa 5 settimane |
-| Secondo picco di 6 settimane al lancio | Sito anticipato di circa 3 mesi |
+| Piano base | Sito online il 17 gennaio 2028 |
+| Ore -5% | Sito online il 20 dicembre 2027 |
+| Ore +5% | Sito online il 14 febbraio 2028 |
+| Ore +10% | Sito online il 13 marzo 2028; il 7 febbraio con il blocco di riserva 17/01-27/02/2028 |
 
 Regola: **quando le ore scendono si taglia prima lo sviluppo nuovo, poi i contatti, e per ultima la cadenza del gioco del giorno**. Il pubblico perdona una funzione in meno, non un giorno senza gioco.
 
@@ -521,9 +522,9 @@ Raccomandazione, non vincolo: un solo codice con tre superfici (Studio, Sito, Ad
 
 ## 16. Domande aperte per il proprietario
 
-1. **Soglia di reddito**: confermi 800 € netti al mese ad aprile 2030 (decisione del 02/01/2027) come "continua" e 400 € come "fermati"? Se il tuo numero è un altro, va scritto ora, perché tutte le soglie intermedie ne derivano.
+1. **Soglia di reddito**: confermi 800 € netti al mese a ottobre 2029 (decisione del 02/01/2027) come "continua" e 400 € come "fermati"? Se il tuo numero è un altro, va scritto ora, perché tutte le soglie intermedie ne derivano.
 2. **Cessione dei diritti**: sei disposto a vendere giochi in esclusiva, a un prezzo doppio, sapendo che escono per sempre dal tuo catalogo? Oppure solo licenze non esclusive?
-3. **Posizione fiscale e vincoli**: puoi svolgere un'attività commerciale (partita IVA o prestazioni occasionali) e ci sono vincoli contrattuali con altre attività che svolgi? Va chiarito prima della prima vendita, prevista a ottobre 2028. La partita IVA va comunicata al datore di lavoro all'avvio.
+3. **Posizione fiscale e vincoli**: puoi svolgere un'attività commerciale (partita IVA o prestazioni occasionali) e ci sono vincoli contrattuali con altre attività che svolgi? Va chiarito prima della prima vendita, prevista ad aprile 2028. La partita IVA va comunicata al datore di lavoro all'avvio.
 4. **Firma**: pubblichi con il tuo nome o con uno pseudonimo? Lo pseudonimo va bene, ma deve essere collegato a te nel registro.
 5. **Format originali**: hai già 2-3 idee di nuovi giochi da mettere nella prova 2? Se no, il primo trimestre comprende anche un'ora a settimana per idearli.
 6. **Budget**: confermi circa 2.300 € per i primi 12 mesi, con un tetto massimo di 4.200 €? Vale anche se il tuo abbonamento agli strumenti di sviluppo con agenti AI è già pagato per altri motivi.

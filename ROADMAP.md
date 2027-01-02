@@ -16,9 +16,9 @@ Convenzioni: **[P]** = decisione del proprietario; **[A]** = scelta dell'archite
 5. **Nessuna API a consumo come scelta predefinita** [P]: il programma raggiunge l'AI attraverso un'unica interfaccia verso il Fornitore AI; la creazione usa Claude Code in modalità non interattiva con l'abbonamento, solo nello Studio privato. I limiti dell'abbonamento sono condivisi con lo sviluppo; il Sito pubblico non dipende dall'abbonamento. L'adattatore API resta possibile, non predefinito.
 6. I Giochi estratti non vanno mai online, con un blocco su tre livelli: domain policy, vincoli del database e un database pubblico separato. Nella creazione si usa solo la conoscenza di formato (regole delle tipologie approvate dal proprietario). L'uso come esempi richiede un parere legale favorevole, atteso il 15 gennaio 2027 (materiali inviati entro il 28 dicembre 2026), e un interruttore [P].
 7. Fase 0 **conclusa il 19/11/2026**, ondate 0.1-0.3 concluse: CI verde su `main` (build e test, vulnerabilità dei pacchetti, controllo dei segreti, immagine Docker); OCR, layout e DDL a runtime eliminati; CLI `dbe` su System.CommandLine e test su PostgreSQL vero; modello di provenienza, diritti e registro in sola aggiunta; Fornitore AI configurato senza API a consumo. Decisioni del 13/11/2026: codice 5 per il registro alterato, PostgreSQL 18, ADR accettati, chiusura con tag `v0.1.1` dopo la PR. Chiusura sul tag `v0.1.1`, approvata dal proprietario il 19/11/2026, con l'immagine `0.1.1` verificata. Studio legale scelto il 14/12/2026: parere atteso il 15/01/2027.
-8. Ore umane del proprietario fino al lancio [S]: circa 160 (153-167), cioè 21 di revisione, 38,5 di prove, 78,5 di lavoro di campo e 22 di marketing, a 2 ore a settimana con un picco di 6 ore per 6 settimane dal 10 maggio 2027. Il codice lo scrivono gli agenti: circa 560 ore-equivalenti, in 28 blocchi (un blocco per ondata). Le fasi sono 11 (0-9 più 1b) e le ondate 38.
-9. Date del piano commerciale: parere legale atteso il 15 gennaio 2027; la soglia **G1** si misura entro il 16 maggio 2027 e si decide il **31 maggio 2027**. Il Sito pubblico va online il **10 luglio 2028**, con limite al 15 settembre 2028; G2 e G3 si spostano al 31 ottobre 2028 (sezione 5, ricalcolo del 02/01/2027).
-10. G6 è fissato al 30 aprile 2030 con 800 € netti al mese; il controllo della soglia resta a G1 (31 maggio 2027). A 30 novembre 2028, a 24 mesi, il Sito ha circa 4,5 mesi di vita e non c'è una stima aggiornata dei ricavi a quella data (sezione 5.4).
+8. Ore umane del proprietario fino al lancio [S]: circa 160 (153-167), cioè 21 di revisione, 38,5 di prove, 78,5 di lavoro di campo e 22 di marketing, a 2 ore a settimana con due picchi di 6 ore (10 maggio - 20 giugno e 1 novembre - 12 dicembre 2027). Il codice lo scrivono gli agenti: circa 560 ore-equivalenti, in 28 blocchi (un blocco per ondata). Le fasi sono 11 (0-9 più 1b) e le ondate 38.
+9. Date del piano commerciale: parere legale atteso il 15 gennaio 2027; la soglia **G1** si misura entro il 2 maggio 2027 e si decide il **31 maggio 2027**. Il Sito pubblico va online il **17 gennaio 2028**, con limite al 15 marzo 2028; G2 e G3 si spostano al 30 aprile 2028 (sezione 5, ricalcolo R6 del 02/01/2027).
+10. G6 è fissato al 31 ottobre 2029 con 800 € netti al mese; il controllo della soglia resta a G1 (31 maggio 2027). A 30 novembre 2028, a 24 mesi, il Sito ha circa 10,5 mesi di vita e non c'è una stima aggiornata dei ricavi a quella data (sezione 5.4).
 11. Restano aperte decisioni non bloccanti per l'avvio. Le prime servono entro il 10 gennaio 2027 (regole delle 4 Tipologie), il 17 gennaio 2027 (verifica delle condizioni d'uso dell'abbonamento) e il 31 gennaio 2027 (`1.1-prova`) (sezione "Domande aperte").
 
 ---
@@ -30,7 +30,7 @@ Convenzioni: **[P]** = decisione del proprietario; **[A]** = scelta dell'archite
 | - | Analisi preliminare | Valutazione del codice, piano commerciale, proposte UX e UI | - | **Fatto** | - |
 | 0 | Fondamenta | Codice verde su .NET 10, CLI funzionante, segreti fuori dai file, CI eseguita, modello di provenienza e diritti | - | **Conclusa** (19/11/2026, tag `v0.1.1`) | Impostazioni manuali su GitHub (GHCR; protezione di `main` e dei tag rimandata, `docs/fase-0-chiusura-decisioni.md`, D1); **parere dello studio 2** (studio scelto il 14/12/2026, materiali entro il 28/12, parere atteso il 15/01/2027, da leggere entro il 24/01) (circa 7 h) |
 | 1 | Estrazione: cruciverba e giochi brevi | Dalla riga di comando una Rivista PDF diventa Giochi salvati nelle tabelle dedicate, con accuratezza misurata e Fornitore AI scelto per misura | 0 | **In corso**: ondate 1.1 e 1.2 chiuse (20/11 e 23/11/2026); prova reale `1.1-prova` entro il 31/01/2027 | PDF di prova, correzione dei risultati attesi, regole delle tipologie da approvare, verifica delle condizioni d'uso dei Fornitori AI, scelta del fornitore predefinito, login OAuth di Claude Code sul PC, conferma delle soglie di accuratezza (circa 19,5 h: 1,5 di revisione, 4,5 di prove, 13,5 di campo) |
-| 1b | Prototipo di revisione della creazione | Generazione (AI per i giochi a parole, algoritmo per sudoku e giochi logici) e schermata di revisione con cronometro per sei famiglie, per misurare G1 entro il 16 maggio 2027 | 0 | In corso: 1b.1 chiusa il 21/11/2026; 1b.2 unita in `main` il 24/11/2026 con CI verde; collaudo entro il 14/03/2027 e pre-release `v0.2.0-prova.1` entro il 21/03 | Regole e brief, **prova 1** (30 candidati a cronometro, 5 per famiglia), decisione G1 (circa 20,75 h: 0,75 di revisione, 5,5 di prove, 14,5 di campo) |
+| 1b | Prototipo di revisione della creazione | Generazione (AI per i giochi a parole, algoritmo per sudoku e giochi logici) e schermata di revisione con cronometro per sei famiglie, per misurare G1 entro il 2 maggio 2027 | 0 | In corso: 1b.1 chiusa il 21/11/2026; 1b.2 unita in `main` il 24/11/2026 con CI verde; collaudo entro il 14/03/2027 e pre-release `v0.2.0-prova.1` entro il 21/03 | Regole e brief, **prova 1** (30 candidati a cronometro, 5 per famiglia), decisione G1 (circa 20,75 h: 0,75 di revisione, 5,5 di prove, 14,5 di campo) |
 | 2 | Fondamenta dell'interfaccia | Studio in container sul PC Windows del proprietario (Docker Desktop, solo rete di casa): accesso con passkey, involucro "Banco", Lettore di base | 1, 1b | Da iniziare | Certificato locale sui dispositivi di casa, passkey (circa 6,25 h: 2,25 di revisione, 4 di prove) |
 | 3 | Studio: acquisizione e revisione | Importare una Rivista e verificarne i Giochi da tastiera, con ricerca, schede e gioco | 2 | Da iniziare | Uso reale su almeno 2 numeri e segnalazione degli attriti (circa 11,25 h: 2,25 di revisione, 2 di prove, 7 di campo) |
 | 4 | Crittografie, tipologie nuove e soluzioni | Estrarre crittografie e giochi a chiave; flusso "tipologia nuova, proposta, conferma o modifica"; soluzioni collegate | 3 | Da iniziare | Pagine di crittografie e di soluzioni, risultati attesi, revisione delle prime tipologie proposte (circa 11,25 h: 2,25 di revisione, 4 di prove, 5 di campo) |
@@ -42,31 +42,31 @@ Convenzioni: **[P]** = decisione del proprietario; **[A]** = scelta dell'archite
 
 ### Stime per fase [S]
 
-Ricalcolo del 02/01/2027 (modello con gli agenti; sostituisce i piani a 10 e a 7 ore a settimana):
+Ricalcolo R6 del 02/01/2027 (modello con gli agenti; sostituisce i piani a 10 e a 7 ore a settimana e quello a 2 ore con un solo picco, che metteva il Sito al 10/07/2028):
 
-- Il codice lo scrivono gli agenti. Il proprietario ha **2 ore umane a settimana**, con un **picco di 6 ore a settimana per 6 settimane dal 10 maggio 2027**.
+- Il codice lo scrivono gli agenti. Il proprietario ha **2 ore umane a settimana**, garantite anche durante i picchi degli altri progetti, e **6 ore a settimana in due picchi**: 10 maggio - 20 giugno 2027 e 1 novembre - 12 dicembre 2027. Il blocco 17 gennaio - 27 febbraio 2028 è di riserva.
 - La revisione del proprietario vale 0,75 h (0,5-1) per ogni blocco di circa 20 ore-equivalenti di codice. Un'ondata conta come un blocco; le ondate "proprietario e Sonnet" contano mezzo blocco, quelle del solo proprietario zero. Fino al lancio sono 28 blocchi, circa 560 ore-equivalenti.
-- Gli agenti fanno un blocco a settimana, quindi il limite sono le ore umane.
-- Nei picchi degli altri progetti DBEnigmistica scende a 0,5 ore a settimana (sezione 5.2); a metà ritmo in due settimane di agosto, a Natale e a Pasqua 2028.
+- Gli agenti fanno circa un blocco a settimana. **Condizione**: le date valgono solo se scrivono il codice in anticipo. Tra maggio e inizio luglio 2027 si chiudono quattro fasi, quindi il codice delle fasi 2-4 va preparato prima di G1, col rischio di rifarne una parte se G1 dice "cambia" o "fermati".
+- Ore a metà ritmo in due settimane di agosto e a Natale.
 - Ordine delle fasi invariato: prima l'estrazione, poi il Sito.
 
 | Fase | Codice (h-eq; blocchi) | Revisione | Prove | Campo | Marketing | Totale umano (h) | Periodo stimato | Rilascio |
 |---|---|---|---|---|---|---|---|---|
 | 0 | 3 ondate | - | - | - | - | 7 (spese) | conclusa il 19 nov 2026 | `v0.1.0`; chiusura `v0.1.1` |
-| 1b (collaudo, prova 1, G1) | 20; 1 | 0,75 | 5,5 | 14,5 | - | 20,75 | 4 gen - 16 mag 2027: collaudo entro il 14 mar, pre-release entro il 21 mar, prova 1 dal 15 mar; **G1 il 31 mag 2027** | `v0.2.0-prova.1` (pre-release), poi `-prova.N` |
+| 1b (collaudo, prova 1, G1) | 20; 1 | 0,75 | 5,5 | 14,5 | - | 20,75 | 4 gen - 2 mag 2027: collaudo entro il 14 mar, pre-release entro il 21 mar, prova 1 dal 15 mar; **G1 il 31 mag 2027** | `v0.2.0-prova.1` (pre-release), poi `-prova.N` |
 | 1 (condizioni, `1.1-prova`, 1.3, 1.4) | 40; 2 | 1,5 | 4,5 | 13,5 | - | 19,5 | fine entro il 6 giu 2027: 1.3 e 1.4 dopo il parere e dopo G1; chiusura entro il 13 giu | `v0.2.0` |
 | Trasloco sul PC personale | - | - | 2,5 | - | - | 2,5 | entro il 24 gen 2027 | - |
-| 2 | 60; 3 | 2,25 | 4 | 0 | - | 6,25 | fine entro il 13 giu 2027 | `v0.3.0` |
+| 2 | 60; 3 | 2,25 | 4 | 0 | - | 6,25 | fine entro il 20 giu 2027 | `v0.3.0` |
 | 3 | 60; 3 | 2,25 | 2 | 7 | - | 11,25 | fine entro il 27 giu 2027 | `v0.4.0` |
-| 4 | 60; 3 | 2,25 | 4 | 5 | - | 11,25 | fine entro il 1 ago 2027 | `v0.5.0` |
-| 5 | 60; 3 | 2,25 | 3,5 | 4 | - | 9,75 | fine entro il 12 set 2027 | `v0.6.0` |
-| 6 | 90; 5 | 3,75 | 3,5 | 5 | - | 12,25 | fine entro il 14 nov 2027 | `v0.7.0` |
-| 7 | 60; 3 | 2,25 | 2 | 6 | - | 10,25 | fine entro il 19 dic 2027 | `v0.8.0` |
-| Marketing prima del lancio | 20 di contenuti (agenti) | - | - | - | 4 di contenuti + 10 di presenza | 14 | fine entro il 5 mar 2028 | landing della fase 4 |
-| 8 | 90; 5 | 3,75 | 7 | 23,5 | - | 34,25 | fine entro il 9 lug 2028; online il **10 lug 2028** (limite 15 set 2028) | `v1.0.0` |
-| Marketing del mese del lancio | - | - | - | - | 8 | 8 | luglio 2028 | - |
+| 4 | 60; 3 | 2,25 | 4 | 5 | - | 11,25 | fine entro il 4 lug 2027 | `v0.5.0` |
+| 5 | 60; 3 | 2,25 | 3,5 | 4 | - | 9,75 | fine entro l'8 ago 2027 | `v0.6.0` |
+| 6 | 90; 5 | 3,75 | 3,5 | 5 | - | 12,25 | fine entro il 3 ott 2027 | `v0.7.0` |
+| 7 | 60; 3 | 2,25 | 2 | 6 | - | 10,25 | fine entro il 7 nov 2027 | `v0.8.0` |
+| Marketing prima del lancio | 20 di contenuti (agenti) | - | - | - | 4 di contenuti + 10 di presenza | 14 | fine entro il 21 nov 2027 | landing della fase 4 |
+| 8 | 90; 5 | 3,75 | 7 | 23,5 | - | 34,25 | 18 ott 2027 - 16 gen 2028, col lavoro di campo nel picco 1 nov - 12 dic; online il **17 gen 2028** (limite 15 mar 2028) | `v1.0.0` |
+| Marketing del mese del lancio | - | - | - | - | 8 | 8 | 17 gen - 13 feb 2028 | - |
 | **Totale fino al lancio** | **560 h-eq; 28 blocchi** | **21 (14-28)** | **38,5** | **78,5** | **22** | **160 (153-167)** | | |
-| 9 (dopo il lancio) | 80; 4 | 3 | 2 | 7 | - | circa 12 | dopo il lancio, ago - ott 2028 | `v1.1.0`... |
+| 9 (dopo il lancio) | 80; 4 | 3 | 2 | 7 | - | circa 12 | dopo il lancio, feb - apr 2028 | `v1.1.0`... |
 
 Le fasi si misurano sulle ore umane: il periodo dice entro quando ciascuna si chiude, non quando gli agenti possono iniziare a scriverne il codice.
 
@@ -265,7 +265,7 @@ Il numero di avvisi della build era 52 prima dell'ondata 0.1. Misurato l'11/11/2
 - *Le ondate 0.1-B e 0.1-C restano fuori da `main` mentre parte la 0.2.* **Superato**: 0.1-B e 0.1-C sono unite in `main` prima della 0.2.
 
 **Dal proprietario (circa 7 h).** Fatti: repository privato e approvazione del primo commit; ADR 001-006 approvati il 13/11/2026; chiusura della fase 0 approvata il 19/11/2026, con immagine `0.1.1` verificata. Restano: impostazioni manuali di `docs/CI.md` (permessi dei flussi, GHCR privato, Dependabot; protezione di `main` e dei tag rimandata, `docs/fase-0-chiusura-decisioni.md`, D1).
-**Parere legale.** Studio legale scelto il 14/12/2026. Materiali inviati allo studio 2 entro il 28/12/2026; **parere scritto atteso entro il 15/01/2027**, da leggere entro il 24/01/2027; l'ondata 1.3 parte solo dopo il parere e dopo G1. Il parere riguarda la sezione 12 del piano commerciale, l'estrazione privata dalle Riviste acquistate, l'invio delle pagine a un Fornitore AI esterno, la tutela dei giochi generati da algoritmo, l'uso dei Giochi estratti come esempi per la creazione. Serve a decidere l'interruttore degli esempi (fase 6), le immagini dei rebus (fase 7) e il lancio del Sito (fase 8). Se non arriva entro il 13 settembre 2027, il lancio resta fermo.
+**Parere legale.** Studio legale scelto il 14/12/2026. Materiali inviati allo studio 2 entro il 28/12/2026; **parere scritto atteso entro il 15/01/2027**, da leggere entro il 24/01/2027; l'ondata 1.3 parte solo dopo il parere e dopo G1. Il parere riguarda la sezione 12 del piano commerciale, l'estrazione privata dalle Riviste acquistate, l'invio delle pagine a un Fornitore AI esterno, la tutela dei giochi generati da algoritmo, l'uso dei Giochi estratti come esempi per la creazione. Serve a decidere l'interruttore degli esempi (fase 6), le immagini dei rebus (fase 7) e il lancio del Sito (fase 8). Se non arriva entro il 9 agosto 2027, il lancio resta fermo.
 
 ---
 
@@ -357,11 +357,11 @@ Il numero di avvisi della build era 52 prima dell'ondata 0.1. Misurato l'11/11/2
 
 ### Fase 1b - Prototipo di revisione della creazione (confermata)
 
-**Obiettivo.** Misurare, entro il 16 maggio 2027, i minuti mediani di revisione e la quota di candidati accettati per **sei famiglie di Giochi, 5 candidati ciascuna** [P]: **crittografia breve** (sottotipi sinonimica e perifrastica), **anagramma a tema**, **rebus**, **cruciverba classico** (9x9-13x13, almeno 3 candidati su 5 di 11x11 o più, la misura "medio" del piano commerciale), **sudoku** e **giochi logici** (futoshiki e nonogramma, confermati dal proprietario l'11/11/2026). Il proprietario decide la soglia **G1 il 31 maggio 2027** (ripianificata il 02/01/2027; il piano commerciale la metteva al 28 febbraio) [P]. Con 5 candidati per famiglia la misura è **indicativa**: la soglia dei 20 minuti per i giochi a parole (60 per il cruciverba) va confermata con la misura ripetuta della fase 6 (anagramma e cruciverba) e della fase 7 (crittografia).
+**Obiettivo.** Misurare, entro il 2 maggio 2027, i minuti mediani di revisione e la quota di candidati accettati per **sei famiglie di Giochi, 5 candidati ciascuna** [P]: **crittografia breve** (sottotipi sinonimica e perifrastica), **anagramma a tema**, **rebus**, **cruciverba classico** (9x9-13x13, almeno 3 candidati su 5 di 11x11 o più, la misura "medio" del piano commerciale), **sudoku** e **giochi logici** (futoshiki e nonogramma, confermati dal proprietario l'11/11/2026). Il proprietario decide la soglia **G1 il 31 maggio 2027** (ripianificata il 02/01/2027; il piano commerciale la metteva al 28 febbraio) [P]. Con 5 candidati per famiglia la misura è **indicativa**: la soglia dei 20 minuti per i giochi a parole (60 per il cruciverba) va confermata con la misura ripetuta della fase 6 (anagramma e cruciverba) e della fase 7 (crittografia).
 
 **Giochi logici scelti** [P, confermati l'11/11/2026; proposti dall'architetto]. *Futoshiki* (5x5-7x7): riusa il risolutore a vincoli del sudoku (quadrato latino più i segni di maggiore e minore tra caselle), la soluzione unica si verifica in millisecondi e la griglia piccola si legge bene da telefono. *Nonogramma* (Hanjie, 10x10-15x15): meccanica diversa, con indizi ai margini e un disegno come premio, e soluzione unica verificabile con un risolutore per righe e colonne più ricerca. Scartati: kakuro (generarlo con soluzione unica costa di più e chiede calcoli), hashi (resa a ponti, non a caselle), griglie logiche a indizi testuali (richiedono testo, quindi AI). Entrambi sono descritti in `docs/giochi_enigmistici.md` (sezione "Puzzles logici numerici").
 
-**Perché qui.** La soglia G1 è la prova di cui dipende tutta la strategia commerciale e richiede circa 14 ore di revisione a cronometro, tra il 15 marzo e il 16 maggio 2027. Il prototipo deve quindi essere collaudato entro il 14 marzo e in pre-release entro il 21 marzo, accanto all'estrazione e non dopo. Non dipende dall'estrazione: usa solo la conoscenza di formato, cioè le regole delle tipologie approvate dal proprietario [P].
+**Perché qui.** La soglia G1 è la prova di cui dipende tutta la strategia commerciale e richiede circa 14 ore di revisione a cronometro, tra il 15 marzo e il 2 maggio 2027. Il prototipo deve quindi essere collaudato entro il 14 marzo e in pre-release entro il 21 marzo, accanto all'estrazione e non dopo. Non dipende dall'estrazione: usa solo la conoscenza di formato, cioè le regole delle tipologie approvate dal proprietario [P].
 
 **Perimetro (volutamente minimo) [P].** Per crittografia breve, anagramma, rebus e cruciverba una richiesta al Fornitore AI di creazione per candidato (Claude Code con l'abbonamento; il modello Opus ha una chiave di configurazione separata da `FornitoreAi:Modello`, D1b-6). Il cruciverba riceve lo schema di caselle nere generato dal programma (D1b-4). Sudoku e giochi logici si generano con un algoritmo e si verificano automaticamente, **senza AI**. Una schermata di revisione con cronometro. Il rebus usa **immagini segnaposto descritte a parole**: le immagini vere restano legate al parere legale. Niente lotti, validatori completi, registro completo, pubblicazione o autenticazione: il prototipo gira solo su `localhost` del PC del proprietario.
 
@@ -380,7 +380,7 @@ Il numero di avvisi della build era 52 prima dell'ondata 0.1. Misurato l'11/11/2
 3. Un test semina stringhe sentinella nello schema `riviste` e verifica che nessun prompt del prototipo le contenga. Il ruolo `dbe_creazione` riceve un errore di permesso su `riviste`.
 4. Il server ascolta solo su `127.0.0.1` (test d'integrazione sull'indirizzo di ascolto).
 5. `dbe eval review-time` su 30 candidati sintetici produce i valori attesi del test.
-6. Il proprietario ha rivisto 5 candidati per ciascuna delle sei famiglie entro il 16 maggio 2027; il rapporto G1 è allegato a una release della 1b (`v0.2.0-prova.1` o successive).
+6. Il proprietario ha rivisto 5 candidati per ciascuna delle sei famiglie entro il 2 maggio 2027; il rapporto G1 è allegato a una release della 1b (`v0.2.0-prova.1` o successive).
 7. Test di proprietà: 1.000 sudoku, futoshiki e nonogrammi generati hanno tutti una e una sola soluzione secondo il risolutore, e la loro generazione fa 0 chiamate al Fornitore AI (contatore dell'adattatore finto).
 8. I candidati rebus contengono solo descrizioni testuali delle vignette: lo schema `prototipo` non ha campi per immagini (il diagramma è `esposto_diagramma`, non `immagine_diagramma`) e nessuna immagine viene generata né importata.
 
@@ -405,9 +405,9 @@ Il numero di avvisi della build era 52 prima dell'ondata 0.1. Misurato l'11/11/2
 - *Prototipo più largo* (sei descrittori, un generatore algoritmico, rebus segnaposto). Segnale: lo stesso del rischio *Prototipo non pronto il 21 marzo*, oppure le ore di costruzione del proprietario superano le 5,5. Contromisura, oltre a quella di quel rischio: sudoku e giochi logici si rivedono appena pronti. Il rebus resta nella prova 1 (decisione del 02/01/2027).
 - *Contesa dei limiti dell'abbonamento* tra prova 1, estrazione della fase 1 e sviluppo. Segnale: generazioni interrotte per finestra esaurita durante le sessioni di prova. Contromisura: i candidati a parole si generano in anticipo, fuori dalle ore di sviluppo, e la sessione di revisione non aspetta il Fornitore AI.
 
-**Dal proprietario (circa 20,75 h).** Costruzione (circa 5,5 h): confermare i giochi logici scelti (domanda aperta 12); approvare in chat le regole delle sei tipologie (circa 2,5 h), con data e versione scritte dall'agente nel campo `regole` del descrittore, in un commit dedicato; correggere i brief tipo delle quattro famiglie generate con l'AI, scritti in bozza da un agente Opus (circa 1,5 h, D1b-7); prova e collaudo del prototipo (circa 1,5 h). **Prova 1** (circa 14 h): 5 candidati per famiglia a cronometro tra il 15 marzo e il 16 maggio 2027. Alle soglie G1 servono circa 100 minuti per la crittografia breve, 100 per l'anagramma, 300 per il cruciverba, 150-225 per il rebus (30-45 minuti l'uno) e circa 50 per sudoku e giochi logici insieme, cioè 12-13 ore, più circa un'ora per brief, note e pause. **Decisione G1 il 31 maggio 2027.**
+**Dal proprietario (circa 20,75 h).** Costruzione (circa 5,5 h): confermare i giochi logici scelti (domanda aperta 12); approvare in chat le regole delle sei tipologie (circa 2,5 h), con data e versione scritte dall'agente nel campo `regole` del descrittore, in un commit dedicato; correggere i brief tipo delle quattro famiglie generate con l'AI, scritti in bozza da un agente Opus (circa 1,5 h, D1b-7); prova e collaudo del prototipo (circa 1,5 h). **Prova 1** (circa 14 h): 5 candidati per famiglia a cronometro tra il 15 marzo e il 2 maggio 2027. Alle soglie G1 servono circa 100 minuti per la crittografia breve, 100 per l'anagramma, 300 per il cruciverba, 150-225 per il rebus (30-45 minuti l'uno) e circa 50 per sudoku e giochi logici insieme, cioè 12-13 ore, più circa un'ora per brief, note e pause. **Decisione G1 il 31 maggio 2027.**
 
-**G1 al 28 febbraio 2027 non tiene [S]; si decide il 31 maggio 2027.** Prima della prova servono circa 14 ore (operazioni 05, 01, 03, 06 e 07, trasloco sul PC personale, lettura del parere e revisione), e la prova 1 ne vale circa 14. Dal 4 gennaio al 28 febbraio ci sono circa 10 ore, 8 a gennaio e 2 in febbraio, per il picco di un altro progetto. La prova 1 va dal 15 marzo al 16 maggio, con il picco di DBEnigmistica dal 10 maggio. Senza picchi di altri progetti nel primo semestre G1 potrebbe cadere il 18 aprile 2027, con tutte le date anticipate di circa 5 settimane. Con l'esito "cambia" la nuova misura si fa entro il 30 giugno 2027.
+**G1 al 28 febbraio 2027 non tiene [S]; si decide il 31 maggio 2027.** Prima della prova servono circa 14 ore (operazioni 05, 01, 03, 06 e 07, trasloco sul PC personale, lettura del parere e revisione), e la prova 1 ne vale circa 14. Dal 4 gennaio al 28 febbraio ci sono circa 16 ore, 8 al mese. La prova 1 va dal 15 marzo al 2 maggio, o al 18 aprile se va bene: restano circa 4 settimane di margine prima di G1. Con l'esito "cambia" la nuova misura si fa entro il 30 giugno 2027.
 
 ---
 
@@ -456,7 +456,7 @@ Il numero di avvisi della build era 52 prima dell'ondata 0.1. Misurato l'11/11/2
 - *PC spento o in sospensione durante un'estrazione lunga.* Segnale: lavori interrotti nella coda. Contromisura: la coda riprende dopo il riavvio (fase 3) e la guida indica come evitare la sospensione durante i lavori.
 - *La griglia ARIA non funziona con i lettori di schermo.* Segnale: la prova manuale con NVDA dell'ondata 2.3 fallisce. Contromisura: la modalità elenco è sempre disponibile.
 
-**Dal proprietario (circa 6,25 h).** Dove gira lo Studio è deciso (PC Windows con Docker Desktop, solo rete di casa) [P]; installare il certificato locale sui dispositivi di casa; registrare le passkey; collaudo. Il collaudo cade dopo G1, entro il 13 giugno 2027, e si tiene breve. Lo Studio gira sul PC personale (sezione 5).
+**Dal proprietario (circa 6,25 h).** Dove gira lo Studio è deciso (PC Windows con Docker Desktop, solo rete di casa) [P]; installare il certificato locale sui dispositivi di casa; registrare le passkey; collaudo. Il collaudo cade dopo G1, entro il 20 giugno 2027, e si tiene breve. Lo Studio gira sul PC personale (sezione 5).
 
 ---
 
@@ -736,10 +736,10 @@ Il numero di avvisi della build era 52 prima dell'ondata 0.1. Misurato l'11/11/2
 
 **Rischi e segnali precoci.**
 - *Il pubblico over 65 non completa il gioco senza aiuto.* Segnale: meno dell'80% di completamento nel gruppo di prova. Contromisura: modalità elenco proposta per prima, guida iniziale più lunga.
-- *Parere legale in ritardo.* Segnale: nessuna risposta entro il 13 settembre 2027. Contromisura: si costruisce tutto, ma il deploy pubblico resta fermo.
-- *Coda sotto i 60 giochi al lancio.* Segnale: meno di 40 approvati al 10 giugno 2028. Contromisura: lancio con un gioco breve al giorno e il format ogni 2 settimane.
+- *Parere legale in ritardo.* Segnale: nessuna risposta entro il 9 agosto 2027. Contromisura: si costruisce tutto, ma il deploy pubblico resta fermo.
+- *Coda sotto i 60 giochi al lancio.* Segnale: meno di 40 approvati al 17 dicembre 2027. Contromisura: lancio con un gioco breve al giorno e il format ogni 2 settimane.
 
-**Dal proprietario (circa 34,25 h, comprese le 15 h per i 60 Giochi, più 8 h di marketing nel mese del lancio).** Marchio neutro e dominio; parere legale ricevuto; privacy e termini; account del server e del fornitore di newsletter; gruppo di prova di 20-30 persone (prova 2); approvazione di 60 Giochi in coda; decisione sul lancio (**10 luglio 2028**, limite 15 settembre 2028). Nome pubblico scelto il 29/11/2026: **Enigmondo**, in attesa dei controlli di marchio e dominio di dicembre 2026; DBEnigmistica resta il nome di lavoro.
+**Dal proprietario (circa 34,25 h, comprese le 15 h per i 60 Giochi, più 8 h di marketing nel mese del lancio).** Marchio neutro e dominio; parere legale ricevuto; privacy e termini; account del server e del fornitore di newsletter; gruppo di prova di 20-30 persone (prova 2); approvazione di 60 Giochi in coda; decisione sul lancio (**17 gennaio 2028**, limite 15 marzo 2028). Nome pubblico scelto il 29/11/2026: **Enigmondo**, in attesa dei controlli di marchio e dominio di dicembre 2026; DBEnigmistica resta il nome di lavoro.
 
 ---
 
@@ -885,9 +885,9 @@ Destino: numero di fase, oppure **Superato** con il motivo. Gli 84 requisiti han
 
 ## 5. Soglie commerciali ridatate
 
-**Sono stime [S].** Ipotesi: 2 ore umane a settimana del proprietario dal 4 gennaio 2027, con un picco di 6 ore per 6 settimane dal 10 maggio 2027; ora umana valorizzata a 50 € (il lavoro degli agenti è un costo fisso); nessuna fase che sfora più del margine di una settimana. Metriche e soglie sono quelle della sezione 8.2 del piano commerciale [P]. Si tengono le date del piano commerciale dove sono raggiungibili; dove non lo sono, la tabella lo dice e propone la data realistica.
+**Sono stime [S].** Ipotesi: 2 ore umane a settimana del proprietario dal 4 gennaio 2027, con due picchi di 6 ore (10 maggio - 20 giugno e 1 novembre - 12 dicembre 2027); ora umana valorizzata a 50 € (il lavoro degli agenti è un costo fisso); nessuna fase che sfora più del margine di una settimana. Metriche e soglie sono quelle della sezione 8.2 del piano commerciale [P]. Si tengono le date del piano commerciale dove sono raggiungibili; dove non lo sono, la tabella lo dice e propone la data realistica.
 
-**Decisione del proprietario del 02/01/2027.** Il codice lo scrivono gli agenti e il proprietario ha 2 ore umane a settimana, con il picco di maggio-giugno 2027. L'ordine delle fasi non cambia (prima l'estrazione, poi il Sito), la prova 1 tiene il rebus e la coda al lancio resta di 60 Giochi. Il Sito pubblico va online il **10 luglio 2028**, con limite al **15 settembre 2028**. Questo piano supera quelli a 10 ore (01/12/2026) e a 7 ore a settimana.
+**Decisione del proprietario del 02/01/2027.** Il codice lo scrivono gli agenti e il proprietario ha 2 ore umane a settimana garantite, su un totale permanente di portafoglio di 16, con due picchi di 6 ore: maggio-giugno e novembre-dicembre 2027. Il secondo picco anticipa il Sito. L'ordine delle fasi non cambia (prima l'estrazione, poi il Sito), la prova 1 tiene il rebus e la coda al lancio resta di 60 Giochi. Il Sito pubblico va online il **17 gennaio 2028**, con limite al **15 marzo 2028** [S]. Questo piano (R6) supera quelli a 10 ore (01/12/2026), a 7 ore e a 2 ore con un solo picco.
 
 **Datore di lavoro.** Il datore di lavoro ha autorizzato per iscritto il 2 gennaio 2027, anche per l'attività pubblica, a queste condizioni: solo fuori dall'orario di lavoro; solo dispositivi, account e licenze personali, con trasloco sul PC personale entro il 28 febbraio 2027; nessun materiale né nome dell'azienda, nemmeno tramite AI; diritti di terzi rispettati. La partita IVA va comunicata all'avvio.
 
@@ -896,41 +896,36 @@ Destino: numero di fase, oppure **Superato** con il motivo. Gli 84 requisiti han
 - Il piano commerciale metteva il Sito online a inizio marzo 2027, dopo il solo Motore di creazione. Con l'ordine scelto [P], prima del Sito ci sono le fasi 1-7 (estrazione, Studio e creazione).
 - Ore umane fino al lancio: circa 160 (153-167), cioè 21 di revisione, 38,5 di prove (con il trasloco), 78,5 di campo e 22 di marketing. A 50 € l'ora valgono circa 8.000 €.
 - Il lavoro di campo domina: la revisione del codice vale solo 21 ore. Pesano i risultati attesi, l'uso reale sulle Riviste, la prova 1 e i 60 Giochi.
-- Le ore mensili della sezione 5.2 arrivano a 160 nel luglio 2028: **Sito online il 10 luglio 2028**.
-- G1 al 28 febbraio 2027 **non tiene**: misura entro il 16 maggio e decisione il 31 maggio 2027 (fase 1b).
+- Le ore della sezione 5.2 arrivano a 152 a metà gennaio 2028: **Sito online il 17 gennaio 2028**. Le altre 8 sono del mese del lancio.
+- G1 al 28 febbraio 2027 **non tiene**: misura entro il 2 maggio e decisione il 31 maggio 2027 (fase 1b).
 
 ### 5.2 Come si dividono le ore umane
 
 | Anno | gen | feb | mar | apr | mag | giu | lug | ago | set | ott | nov | dic | Totale |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| 2027 | 8 | 2 | 7 | 5 | 26 | 16 | 8 | 8 | 3,5 | 6,5 | 10 | 6 | 106 |
-| 2028 | 10 | 2 | 8 | 7 | 10 | 8 | 9 (lancio) | - | - | - | - | - | 54 |
+| 2027 | 8 | 8 | 10 | 8 | 26 | 16 | 8 | 8 | 8 | 8 | 30 | 10 | 148 |
+| 2028 | 10 (lancio) | 2 | - | - | - | - | - | - | - | - | - | - | 12 |
 
-**Picchi degli altri progetti (ipotesi, da confermare con il portafoglio).** In ciascuno DBEnigmistica scende a 0,5 ore a settimana per 4 settimane:
-
-- RemoteHostSync, febbraio 2027;
-- un gioco, dal 22 marzo al 18 aprile 2027;
-- AppCanzoniere, tra settembre e ottobre 2027;
-- un altro progetto, febbraio 2028.
+**Picchi [P].** Il portafoglio ha 16 ore umane a settimana, in modo permanente. DBEnigmistica ne ha 2 garantite anche durante i picchi degli altri progetti e 6 nei propri: 10 maggio - 20 giugno 2027 e 1 novembre - 12 dicembre 2027. Il blocco 17 gennaio - 27 febbraio 2028 è di riserva e non è contato nella tabella.
 
 La quota del lavoro comune del portafoglio (2,1 ore al mese) sta nel bilancio del portafoglio e non in queste ore.
 
-**Marketing (22 ore).** 4 ore di revisione dei contenuti scritti dagli agenti e 10 di presenza (ascolto dei gruppi 2, contatto di 40 persone 4, landing e newsletter 4) entro il 5 marzo 2028, più 8 ore nel mese del lancio. Non c'è una quota fissa mensile.
+**Marketing (22 ore).** 4 ore di revisione dei contenuti scritti dagli agenti e 10 di presenza (ascolto dei gruppi 2, contatto di 40 persone 4, landing e newsletter 4) entro il 21 novembre 2027, più 8 ore nel mese del lancio. Non c'è una quota fissa mensile.
 
 ### 5.3 Soglie
 
 | Soglia | Data nel piano commerciale | **Data in questa roadmap** | Esito | Metrica e soglia "continua" (invariate) |
 |---|---|---|---|---|
-| **G1 Motore** | 28 feb 2027 | **31 mag 2027** (misura entro il 16 mag) | Spostata, +3 mesi. Con l'esito "cambia", nuova misura entro il 30 giu 2027 | Gioco breve ≤ 20 min, cruciverba medio ≤ 60 min, almeno il 50% accettato |
-| MVP pronto | fine feb 2027 | inizio lug 2028 | **Non raggiungibile**: +16 mesi | 60 giochi in coda, Sito giocabile, prova over 65, registro completo |
-| Sito online | inizio mar 2027 | **10 lug 2028** (limite 15 set 2028) | **Non raggiungibile**: +16 mesi | - |
-| **G2 Pubblico** | 31 mag 2027 | **31 ott 2028** | **Non raggiungibile**: +17 mesi, perché servono 3 mesi di Sito online | Almeno 300 iscritti, 25% di ritorno, 25 raccolte vendute |
-| **G3 Compratori** | 31 ago 2027 | **31 ott 2028** | **Non raggiungibile**: +14 mesi. Il campionario richiede il dossier e una demo pubblica | Almeno 20 proposte, 3 risposte interessate, 1 vendita |
-| **G4 Ricavo** | 30 nov 2027 | **30 apr 2029** | **Non raggiungibile**: +17 mesi | Almeno 200 € netti al mese e 1 compratore pagante |
-| **G5 Crescita** | 31 mag 2028 | **31 ott 2029** | **Non raggiungibile**: +17 mesi | Almeno 450 € netti al mese |
-| **G6 Esito** | 30 nov 2028 | **30 apr 2030** (21 mesi di Sito) | **Non raggiungibile**: +17 mesi. Soglia invariata | Almeno 800 € netti al mese; sotto i 400 € ci si ferma |
+| **G1 Motore** | 28 feb 2027 | **31 mag 2027** (misura entro il 2 mag) | Spostata, +3 mesi. Con l'esito "cambia", nuova misura entro il 30 giu 2027 | Gioco breve ≤ 20 min, cruciverba medio ≤ 60 min, almeno il 50% accettato |
+| MVP pronto | fine feb 2027 | inizio gen 2028 | **Non raggiungibile**: +10 mesi | 60 giochi in coda, Sito giocabile, prova over 65, registro completo |
+| Sito online | inizio mar 2027 | **17 gen 2028** (limite 15 mar 2028) | **Non raggiungibile**: +10 mesi | - |
+| **G2 Pubblico** | 31 mag 2027 | **30 apr 2028** | **Non raggiungibile**: +11 mesi, perché servono 3 mesi di Sito online | Almeno 300 iscritti, 25% di ritorno, 25 raccolte vendute |
+| **G3 Compratori** | 31 ago 2027 | **30 apr 2028** | **Non raggiungibile**: +8 mesi. Il campionario richiede il dossier e una demo pubblica | Almeno 20 proposte, 3 risposte interessate, 1 vendita |
+| **G4 Ricavo** | 30 nov 2027 | **31 ott 2028** | **Non raggiungibile**: +11 mesi | Almeno 200 € netti al mese e 1 compratore pagante |
+| **G5 Crescita** | 31 mag 2028 | **30 apr 2029** | **Non raggiungibile**: +11 mesi | Almeno 450 € netti al mese |
+| **G6 Esito** | 30 nov 2028 | **31 ott 2029** (21 mesi di Sito) | **Non raggiungibile**: +11 mesi. Soglia invariata | Almeno 800 € netti al mese; sotto i 400 € ci si ferma |
 
-Regola usata per G2 e G4-G6: i mesi di Sito online del piano commerciale (3, 9, 15 e 21), contati dal 10 luglio 2028 e arrotondati a fine mese.
+Regola usata per G2 e G4-G6: i mesi di Sito online del piano commerciale (3, 9, 15 e 21), contati dal 17 gennaio 2028 e arrotondati a fine mese.
 
 Se G1 è "fermati" il 31 maggio 2027, si applica la regola del piano commerciale: niente più strategia commerciale. Le fasi 2-5 proseguono solo se il proprietario vuole lo Studio per uso personale; le fasi 6-9 si annullano.
 
@@ -939,23 +934,23 @@ Se G1 è "fermati" il 31 maggio 2027, si applica la regola del piano commerciale
 | Elemento | Piano commerciale | Data in questa roadmap | Esito |
 |---|---|---|---|
 | Prova 0, parere legale | gen-feb 2027 | Materiali allo studio 2 entro il 28 dic 2026; parere scritto entro il 15 gen 2027 | Anticipata, in tempo per G1 |
-| Prova 1, costo di creazione | feb 2027 | 15 mar - 16 mag 2027 (fase 1b), 6 famiglie con 5 candidati ciascuna, senza spesa API | Spostata, +3 mesi |
-| Prova 2, gradimento del formato | fine feb 2027 | giu 2028 (fase 8, ondata 8.5) | Spostata |
-| Prova 3, abitudine | mar-mag 2027 | lug - ott 2028 | Spostata |
-| Prova 4, raccolta PDF e questionario | apr-mag 2027 | ago - ott 2028 | Spostata |
-| Prova 5, compratori | prime 10 proposte a mag 2027, 20 ad ago 2027 | 10 entro il 31 ago 2028, 20 entro il 31 ott 2028 | Spostata |
-| L1 prima vendita | entro ago 2027 | entro ott 2028 | Spostata |
-| L2 gioco del giorno in licenza | set 2027 | dic 2028 | Spostata |
-| L3 primo PDF | apr-mag 2027 | set 2028 | Spostata |
+| Prova 1, costo di creazione | feb 2027 | 15 mar - 2 mag 2027 (fase 1b), 6 famiglie con 5 candidati ciascuna, senza spesa API | Spostata, +3 mesi |
+| Prova 2, gradimento del formato | fine feb 2027 | dic 2027 (fase 8, ondata 8.5) | Spostata |
+| Prova 3, abitudine | mar-mag 2027 | gen - apr 2028 | Spostata |
+| Prova 4, raccolta PDF e questionario | apr-mag 2027 | feb - apr 2028 | Spostata |
+| Prova 5, compratori | prime 10 proposte a mag 2027, 20 ad ago 2027 | 10 entro il 29 feb 2028, 20 entro il 30 apr 2028 | Spostata |
+| L1 prima vendita | entro ago 2027 | entro apr 2028 | Spostata |
+| L2 gioco del giorno in licenza | set 2027 | giu 2028 | Spostata |
+| L3 primo PDF | apr-mag 2027 | mar 2028 | Spostata |
 | L3 primo libro KDP | ott 2027 | per Natale 2028 solo se 100 giochi approvati e l'esportazione sono pronti entro il 15 nov 2028; altrimenti ott 2029 | A rischio |
-| L4 abbonamento | non prima di dic 2027 | non prima di mag 2029 | Spostata |
-| L5 licenza per strutture | dopo mag 2028 | dopo ott 2029 | Spostata |
+| L4 abbonamento | non prima di dic 2027 | non prima di nov 2028 | Spostata |
+| L5 licenza per strutture | dopo mag 2028 | dopo apr 2029 | Spostata |
 
-**Effetto sull'obiettivo dei 24 mesi.** A 24 mesi (30 novembre 2028) il Sito ha circa 4,5 mesi di vita. Per quella data non c'è una stima aggiornata dei ricavi: G6 è al 30 aprile 2030 con 800 € al mese e il controllo della soglia resta a G1 (31 maggio 2027).
+**Effetto sull'obiettivo dei 24 mesi.** A 24 mesi (30 novembre 2028) il Sito ha circa 10,5 mesi di vita. Per quella data non c'è una stima aggiornata dei ricavi: G6 è al 31 ottobre 2029 con 800 € al mese e il controllo della soglia resta a G1 (31 maggio 2027).
 
 **Le soglie a 50 € l'ora.** 2 ore a settimana sono circa 8,7 ore al mese, cioè circa 430 € di tempo. Il pareggio a costo pieno è circa 580 € al mese (430 € di tempo più circa 150 € di costi vivi), e gli 800 € di G6 lo superano. A 2 ore a settimana non regge il gioco del giorno (105 minuti) insieme al resto del lavoro: le ore dopo il lancio vanno ridecise prima del lancio.
 
-**Varianti.** Piano base: 2 ore con picco di 6 (questa sezione). Con un picco di 4 ore il Sito va online il 28 agosto 2028. Senza picchi di altri progetti nel primo semestre 2027, G1 cade il 18 aprile e tutte le date si anticipano di circa 5 settimane. Un secondo picco di 6 settimane al lancio anticiperebbe il Sito di circa 3 mesi. Superati: 7 ore a settimana (Sito l'11/10/2027) e 10 ore (Sito il 1/07/2027).
+**Varianti.** Piano base: 2 ore con due picchi di 6 (questa sezione), Sito il 17 gennaio 2028. Con il 5% di ore in meno il Sito va online il 20 dicembre 2027; con il 5% in più il 14 febbraio 2028; con il 10% in più il 13 marzo 2028, o il 7 febbraio usando il blocco di riserva. Superati: 2 ore con un solo picco (Sito il 10/07/2028), 7 ore a settimana (Sito l'11/10/2027) e 10 ore (Sito il 1/07/2027).
 
 ---
 
@@ -985,23 +980,22 @@ Se G1 è "fermati" il 31 maggio 2027, si applica la regola del piano commerciale
 
 ## 7. Domande aperte
 
-Decisioni del 13/11/2026 per la chiusura della fase 0, con `docs/fase-0-chiusura-decisioni.md`: protezione di `main` rimandata (piano GitHub), codice 5 per il registro alterato, PostgreSQL 18, modello predefinito `claude-sonnet-5-5` confermato, ADR 001-006 accettati, chiusura con `v0.1.1`. Decisioni già chiuse dal proprietario il 10/11/2026 e recepite: interfaccia React e TypeScript con API ASP.NET Core e involucro Tauri; prototipo di creazione confermato (fase 1b) e date del piano commerciale tenute dove possibile; Giochi estratti nella creazione solo dopo un parere legale favorevole, dietro interruttore. Chiuse nella stessa data con `docs/fase-0-decisioni.md`: lo Studio gira sul PC Windows del proprietario con Docker Desktop, solo sulla rete di casa (era la domanda 1); nessuna API a consumo come scelta predefinita, AI raggiunta tramite un'unica interfaccia verso il Fornitore AI; prova 1 con sei famiglie e 5 candidati ciascuna (era la domanda 2). Chiusa l'11/11/2026, con `docs/ondata-0-2-decisioni.md`: giochi logici della prova 1 confermati, cioè sudoku, futoshiki e nonogramma (era la domanda 12). I numeri delle domande restanti non cambiano. Decisioni del 19/11/2026 per la fase 1, con `docs/fase-1-decisioni.md`: Set di riferimento solo sul PC (ADR 008); rendering con PDFiumCore e `bblanchon.PDFium` (ADR 009); estrazione dal vivo su Windows con login OAuth, con il container rimandato alla fase 2 (ADR 010); risposta grezza in una tabella cancellabile (ADR 011); Archivio, ondate e rami e versioni (D1, D4, D6). Decisioni del 20/11/2026 per la fase 1b, con `docs/fase-1b-decisioni.md`: prototipo avviato con `dbe prototipo` su Windows (D1b-1); candidati solo nello schema `prototipo` (D1b-2); tutti i candidati validi, senza scelta a mano (D1b-3); schema di caselle nere dal programma (D1b-4); crittografie sinonimica e perifrastica (D1b-5); Opus per la creazione (D1b-6); brief in bozza scritti da un agente (D1b-7); numerazione `v0.2.0-prova.N` (D1b-8, che chiude la domanda q8 della fase 1); ADR 007 nella 1b.2 (D1b-9). Decisioni del 23/11/2026 per la 1b.2, con `docs/ondata-1b-2-decisioni.md` (D1b.2-1 - D1b.2-4). Decisioni del 02/01/2027: agenti per il codice e 2 ore umane a settimana, con picco di 6 ore per 6 settimane dal 10/05/2027; ordine delle fasi invariato (prima l'estrazione); prova 1 con il rebus e 60 Giochi in coda al lancio; decisione G1 il 31/05/2027; Sito online il 10/07/2028 con limite al 15/09/2028; G2 e G3 al 31/10/2028, G4 al 30/04/2029, G5 al 31/10/2029, G6 al 30/04/2030 con 800 €; autorizzazione scritta del datore di lavoro (sezione 5); scadenze del proprietario ripianificate. Nessuna domanda numerata si chiude per intero: la 13 resta aperta sulle condizioni d'uso.
+Decisioni del 13/11/2026 per la chiusura della fase 0, con `docs/fase-0-chiusura-decisioni.md`: protezione di `main` rimandata (piano GitHub), codice 5 per il registro alterato, PostgreSQL 18, modello predefinito `claude-sonnet-5-5` confermato, ADR 001-006 accettati, chiusura con `v0.1.1`. Decisioni già chiuse dal proprietario il 10/11/2026 e recepite: interfaccia React e TypeScript con API ASP.NET Core e involucro Tauri; prototipo di creazione confermato (fase 1b) e date del piano commerciale tenute dove possibile; Giochi estratti nella creazione solo dopo un parere legale favorevole, dietro interruttore. Chiuse nella stessa data con `docs/fase-0-decisioni.md`: lo Studio gira sul PC Windows del proprietario con Docker Desktop, solo sulla rete di casa (era la domanda 1); nessuna API a consumo come scelta predefinita, AI raggiunta tramite un'unica interfaccia verso il Fornitore AI; prova 1 con sei famiglie e 5 candidati ciascuna (era la domanda 2). Chiusa l'11/11/2026, con `docs/ondata-0-2-decisioni.md`: giochi logici della prova 1 confermati, cioè sudoku, futoshiki e nonogramma (era la domanda 12). I numeri delle domande restanti non cambiano. Decisioni del 19/11/2026 per la fase 1, con `docs/fase-1-decisioni.md`: Set di riferimento solo sul PC (ADR 008); rendering con PDFiumCore e `bblanchon.PDFium` (ADR 009); estrazione dal vivo su Windows con login OAuth, con il container rimandato alla fase 2 (ADR 010); risposta grezza in una tabella cancellabile (ADR 011); Archivio, ondate e rami e versioni (D1, D4, D6). Decisioni del 20/11/2026 per la fase 1b, con `docs/fase-1b-decisioni.md`: prototipo avviato con `dbe prototipo` su Windows (D1b-1); candidati solo nello schema `prototipo` (D1b-2); tutti i candidati validi, senza scelta a mano (D1b-3); schema di caselle nere dal programma (D1b-4); crittografie sinonimica e perifrastica (D1b-5); Opus per la creazione (D1b-6); brief in bozza scritti da un agente (D1b-7); numerazione `v0.2.0-prova.N` (D1b-8, che chiude la domanda q8 della fase 1); ADR 007 nella 1b.2 (D1b-9). Decisioni del 23/11/2026 per la 1b.2, con `docs/ondata-1b-2-decisioni.md` (D1b.2-1 - D1b.2-4). Decisioni del 02/01/2027 (piano R6): agenti per il codice; 16 ore umane a settimana per il portafoglio, di cui 2 garantite a DBEnigmistica, e 6 nei picchi 10/05-20/06/2027 e 1/11-12/12/2027, con riserva 17/01-27/02/2028; ordine delle fasi invariato (prima l'estrazione); prova 1 con il rebus e 60 Giochi in coda al lancio; decisione G1 il 31/05/2027; Sito online il 17/01/2028 con limite al 15/03/2028; G2 e G3 al 30/04/2028, G4 al 31/10/2028, G5 al 30/04/2029, G6 al 31/10/2029 con 800 €; autorizzazione scritta del datore di lavoro (sezione 5); scadenze del proprietario ripianificate. Si chiude la domanda 16 (picchi degli altri progetti); la 13 resta aperta sulle condizioni d'uso.
 
 | # | Domanda | Opzioni e raccomandazione | Entro | Blocca |
 |---|---|---|---|---|
 | 3 | **Cosa significa "giochi a chiave"?** | Interpretazione proposta: crittografie più cruciverba crittografato | 27 giu 2027 | Fase 4 |
 | 4 | **"Nessun contatto esterno" esclude anche le proposte a freddo ai compratori?** | Interpretazione proposta: come nel piano commerciale, si parte senza contatti né partner e le proposte a freddo restano. Altrimenti G3 va riscritta e L1-L2 dipendono solo da richieste spontanee | Prima della fase 8 | G3 |
-| 5 | **G6 e soglia a 24 mesi** | Decisa il 02/01/2027: G6 il 30 aprile 2030 con 800 € al mese. Non c'è una stima aggiornata a 24 mesi: il controllo della soglia resta a G1 | 31 mag 2027 (G1) | Soglie finali |
+| 5 | **G6 e soglia a 24 mesi** | Decisa il 02/01/2027: G6 il 31 ottobre 2029 con 800 € al mese. Non c'è una stima aggiornata a 24 mesi: il controllo della soglia resta a G1 | 31 mag 2027 (G1) | Soglie finali |
 | 6 | Soglie di accuratezza dell'estrazione | Valori iniziali nella fase 1, da confermare dopo la linea di base | Fine fase 1 | Chiusura della fase 1 |
 | 7 | Lessico italiano e sua licenza | Scelta dopo la ricerca dell'ondata 6.1 | Fase 6 | Validatori |
 | 8 | Marca temporale: qualificata eIDAS o RFC 3161 semplice? | Dal parere legale (sezione 12 del piano commerciale) | Fase 6 | Approvazione nel registro |
 | 9 | Immagini dei rebus creati: solo libreria con licenza, o anche generate dall'AI? | Raccomandata solo libreria finché il legale non si esprime | Fase 7 | Rebus creati |
 | 10 | Fornitore della newsletter e del server pubblico | Fornitore europeo con doppia conferma; Hetzner come da piano commerciale | Fase 8 | Lancio |
-| 11 | Domande ancora aperte del piano commerciale (sezione 16): soglia di reddito, cessione in esclusiva, posizione fiscale, firma o pseudonimo, idee di format, budget | Restano del proprietario; la posizione fiscale va chiarita prima della prima vendita (ott 2028); la comunicazione della partita IVA al datore di lavoro va fatta all'avvio | Varie | Fasi 7-9 |
+| 11 | Domande ancora aperte del piano commerciale (sezione 16): soglia di reddito, cessione in esclusiva, posizione fiscale, firma o pseudonimo, idee di format, budget | Restano del proprietario; la posizione fiscale va chiarita prima della prima vendita (apr 2028); la comunicazione della partita IVA al datore di lavoro va fatta all'avvio | Varie | Fasi 7-9 |
 | 13 | **Condizioni d'uso dei Fornitori AI** | Il proprietario verifica: l'abbonamento Claude per l'uso non interattivo di Claude Code, anche in container; i piani gratuiti candidati (uso dei dati per addestramento, limiti di volume). L'invio di pagine di Riviste a piani gratuiti è anche tra le domande al legale | Abbonamento: 17 gen 2027; piani gratuiti: prima dell'ondata 1.4 (dopo G1) | Fasi 1 e 1b; scelta del fornitore predefinito; container (fase 2, ADR 010) |
 | 14 | **Set di PDF di prova** | Almeno 4 testate, con scansioni; idealmente 20-30 pagine di tipologie diverse | 13 giu 2027 | Fase 1 (Set di riferimento) |
 | 15 | **Nome pubblico del prodotto** | Scelto il 29/11/2026: Enigmondo. Restano i controlli di marchio (EUIPO, TMview, UIBM; classi 9, 42, 41, 16) e di dominio (enigmondo.it, enigmondo.com), da fare a dicembre 2026 | Esito dei controlli di dicembre 2026 (da chiedere a PORTFOLIO) | Fase 8 (marchio e dominio) |
-| 16 | **Picchi degli altri progetti** | Le ipotesi della sezione 5.2 vanno confermate dal portafoglio; senza picchi nel primo semestre 2027 G1 si anticipa al 18 aprile | Gen 2027 | Date di G1 e del Sito |
 
 ---
 
@@ -1012,8 +1006,9 @@ Decisioni del 13/11/2026 per la chiusura della fase 0, con `docs/fase-0-chiusura
 | 1 | **Il tempo del proprietario non basta**: circa 160 ore umane prima del lancio, a 2 ore a settimana, in gran parte di campo | Un mese sotto la quota del piano (sezione 5.2), oppure due fasi di fila oltre le ore stimate del 50% | Una sola sessione di decisione e una di collaudo per fase; si taglia prima l'ampiezza delle fasi 5, 7 e 9, mai la CI o il registro |
 | 2 | **La misura di G1 sul prototipo non vale per il motore completo**: un cruciverba ottenuto da una sola richiesta all'AI può dare tempi peggiori di quello col risolutore, mentre un gioco breve senza validatori completi può darli migliori. In più la prova 1 e la fase 1 competono per le stesse ore tra marzo e giugno, e con 5 candidati per famiglia la misura è solo indicativa | Prototipo non pronto al 21 marzo; più di 10 incroci incoerenti per griglia; quartili molto distanti; tempi delle fasi 6 e 7 peggiori di quelli della prova 1 | Priorità della fase 1b sulla calibrazione dell'estrazione; schema delle caselle nere generato dal programma (D1b-4); misure di conferma in fase 6 (anagramma, cruciverba) e 7 (crittografia) con decisione esplicita del proprietario |
 | 3 | **Accuratezza o capacità dell'estrazione insufficienti sulle pagine reali** (scansioni, griglie, rebus) | Linea di base della fase 1 sotto le soglie dopo l'ondata di messa a punto, oppure troppe poche pagine per finestra dell'abbonamento | DPI più alti, seconda chiamata sul ritaglio, fornitore gratuito o locale dove basta; adattatore API solo se l'ostacolo è misurato e il proprietario accetta la spesa; in ultima istanza tutte le griglie delle scansioni passano per la verifica manuale |
-| 4 | **Legale**: uso delle Riviste, invio delle pagine a Fornitori AI esterni, tutela dei giochi creati (anche di quelli generati da algoritmo), immagini dei rebus, privacy della misurazione | Materiali non inviati entro il 28 dic 2026; parere non arrivato entro il 15 gen 2027 (ultima tolleranza il 13 set 2027 per il lancio); un parere che boccia l'estrazione o l'invio delle pagine a un fornitore esterno | Materiali inviati allo studio 2 in fase 0; archivi separati e permessi del database; interruttori spenti di default; modello aperto locale come ripiego per l'estrazione; lancio subordinato al parere |
+| 4 | **Legale**: uso delle Riviste, invio delle pagine a Fornitori AI esterni, tutela dei giochi creati (anche di quelli generati da algoritmo), immagini dei rebus, privacy della misurazione | Materiali non inviati entro il 28 dic 2026; parere non arrivato entro il 15 gen 2027 (ultima tolleranza il 9 ago 2027 per il lancio); un parere che boccia l'estrazione o l'invio delle pagine a un fornitore esterno | Materiali inviati allo studio 2 in fase 0; archivi separati e permessi del database; interruttori spenti di default; modello aperto locale come ripiego per l'estrazione; lancio subordinato al parere |
 | 5 | **Dipendenza dal Fornitore AI** (condizioni dell'abbonamento, piani gratuiti ritirati o ridotti, modelli ritirati). Il modello predefinito è `claude-sonnet-5-5`, confermato il 13/11/2026 (`docs/fase-0-chiusura-decisioni.md`, D4) | Errori di modello inesistente, cambi delle condizioni d'uso, quota gratuita ridotta | Interfaccia unica e adattatori in configurazione, confronto dei fornitori ripetibile sul set, test riprodotti indipendenti dal fornitore |
 | 6 | **Contesa dei limiti dell'abbonamento** tra sviluppo, creazione ed estrazione (il 10/11/2026 un agente si è già fermato per il limite delle 5 ore) | Ondate ferme per limite raggiunto; estrazioni o lotti di creazione interrotti per finestra esaurita | Estrazione e creazione pianificate in orari diversi dal lavoro degli agenti; misura delle pagine per finestra in fase 1; code che si fermano e riprendono da sole; adattatore API solo se l'ostacolo è misurato |
 | 7 | **Trasloco sul PC personale**: Archivio, Set di riferimento e Registrazioni non sono in git | Trasloco non fatto entro il 24/01/2027 (condizione del datore di lavoro: 28/02/2027) | Copia su un supporto personale; poi Docker Desktop, `.env` e login di Claude Code con l'account personale |
-| 8 | **Picchi degli altri progetti** diversi da quelli ipotizzati (sezione 5.2) | Un picco nuovo o spostato | Ogni picco di 4 settimane costa circa 3 settimane di calendario: si ricalcolano G1 e il Sito |
+| 8 | **Picchi di DBEnigmistica ridotti o persi**, o 2 ore non rispettate nei picchi altrui (sezione 5.2) | Meno di 6 ore in una settimana di picco, o meno di 2 nelle altre | Un picco perso toglie 24 ore, cioè circa 12 settimane a 2 ore: si usa il blocco di riserva e si ricalcola il Sito |
+| 9 | **Codice non pronto in anticipo**: tra maggio e inizio luglio 2027 si chiudono quattro fasi | Codice delle fasi 2-4 non pronto a G1 (31 maggio 2027) | Un blocco a settimana da gennaio; se G1 dice "cambia" o "fermati" si accetta di rifare una parte |

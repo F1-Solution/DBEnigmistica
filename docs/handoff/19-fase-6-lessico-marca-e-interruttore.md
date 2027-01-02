@@ -11,7 +11,7 @@ Scegliere il lessico italiano e il servizio di marca temporale. Decidere l'inter
 
 ## Scadenza
 
-Chiusura della fase 6, stimata al **14 novembre 2027**. Il parere legale (file 04) deve essere già ricevuto.
+Chiusura della fase 6, stimata al **3 ottobre 2027**. Il parere legale (file 04) deve essere già ricevuto.
 
 ## Tempo stimato
 
