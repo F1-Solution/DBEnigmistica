@@ -1,6 +1,6 @@
 # 04 - Domande al legale
 
-**Stato:** Da fare
+**Stato:** Studio legale scelto il 14/12/2026; materiali inviati entro il 28/12/2026; parere atteso il 15/01/2027, da leggere entro il 24/01/2027
 **Fase:** 0 (azione con scadenza), poi fasi 1, 6, 7 e 8
 
 ## Scopo
@@ -9,9 +9,9 @@ Scegliere il legale e inviargli le domande scritte. Le risposte decidono l'inter
 
 ## Scadenze
 
-- **15 dicembre 2026**: invio delle domande (ROADMAP, fase 0).
-- **28 febbraio 2027**: risposta attesa (ROADMAP, fase 0).
-- **30 aprile 2027**: ultima data utile. Dopo questa data il lancio resta fermo (ROADMAP, rischio 4).
+- **28 dicembre 2026**: invio dei materiali allo studio 2 (ROADMAP, fase 0).
+- **15 gennaio 2027**: parere scritto atteso, da leggere entro il 24 gennaio. L'ondata 1.3 parte solo dopo il parere e dopo G1.
+- **13 settembre 2027**: ultima data utile. Dopo questa data il lancio resta fermo (ROADMAP, rischio 4).
 
 ## Tempo stimato
 
@@ -42,7 +42,7 @@ AVVERTENZA: Non allegare pagine delle Riviste alle domande.
 3. Scrivi un'email al legale. Incolla le domande come elenco numerato.
    Risultato: L'email è pronta.
 
-4. Invia l'email entro il **15 dicembre 2026**. Chiedi risposta entro il **28 febbraio 2027**.
+4. Invia l'email entro il **28 dicembre 2026**. Chiedi il parere entro il **15 gennaio 2027**.
    Risultato: L'email è inviata. Conserva la data.
 
 5. Quando il legale risponde, salva il parere in una cartella fuori dal repository.
@@ -53,8 +53,8 @@ AVVERTENZA: Non allegare pagine delle Riviste alle domande.
 
 ## Verifica finale
 
-- Email inviata con data entro il 15 dicembre 2026.
-- Risposta ricevuta, o sollecito inviato dopo il 28 febbraio 2027.
+- Email inviata con data entro il 28 dicembre 2026.
+- Risposta ricevuta, o sollecito inviato dopo il 15 gennaio 2027.
 
 ## Cosa consegnare all'agente principale
 
@@ -74,7 +74,7 @@ Non inviare il testo integrale del parere. Non inviare il nome del legale in doc
 
 ## Appendice - Bozza delle domande
 
-Bozza da rivedere con il proprietario prima dell'invio. Le domande 1-9 vanno inviate entro il 15 dicembre 2026. Le domande 10 e 11 possono seguire.
+Bozza da rivedere con il proprietario prima dell'invio. Le domande 1-9 vanno inviate entro il 28 dicembre 2026. Le domande 10 e 11 possono seguire.
 
 1. Il registro indicato nella sezione 12 del piano commerciale (punti 1-11) basta per dimostrare il contributo umano ai sensi della legge 132/2025? Quali punti mancano o sono superflui?
 2. Un Gioco creato con l'AI, con brief scritto prima, scelte umane e modifiche documentate, è un'opera tutelabile? Quali elementi servono?
