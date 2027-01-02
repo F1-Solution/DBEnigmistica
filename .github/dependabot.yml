@@ -34,6 +34,10 @@ updates:
     open-pull-requests-limit: 10
     # Versioni esatte in package.json: Dependabot propone l'aggiornamento esatto e basta, anche per i salti maggiori da rivedere.
     versioning-strategy: increase
+    ignore:
+      # typescript-eslint non accetta ancora TypeScript 7.
+      - dependency-name: "typescript"
+        update-types: ["version-update:semver-major"]
     groups:
       interfaccia-minor-and-patch:
         patterns: ["*"]
